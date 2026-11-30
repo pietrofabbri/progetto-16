@@ -1021,6 +1021,12 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
 .slide.attiva .p6-dentro{animation:p6-dentro 10s infinite}.slide.attiva .p6-fuori{animation:p6-fuori 10s infinite}
 @keyframes p6-dentro{0%,35%{opacity:1}40%,100%{opacity:0}}
 @keyframes p6-fuori{0%,40%{opacity:0}45%,95%{opacity:1}100%{opacity:0}}
+/* 30/11 sera: leggibilità. Firma: frasi più grandi (c'era spazio vuoto), lontane dal foglietto in basso a destra;
+   occhiello che va a capo prima del cartellino «da solo» e del cronometro; etichette piccole un po' più grandi. */
+section[data-id^="firma-"] .frasi4.firmate{font-size:clamp(18px,min(2vw,3.4vh),36px);gap:1.8vh;justify-content:flex-start;margin-top:2vh;max-width:calc(100% - 16vw)}
+section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{max-width:calc(100% - 300px)}
+.bici-due .ora{font-size:.9em}
+.recap>div>span,.catena>div>span,.catena>div>em.bollo,.scala-m>div>span,.gara-tre>div>span,.gara-tre>div>b{font-size:max(1em,18px)}
 </style>
 
 
@@ -1147,6 +1153,33 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
 <section class="slide scena" data-id="firma-mani" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Zona 2 del foglietto · una frase alla volta · prima il lato destro (D), poi il sinistro (S)</div>
   <div class="voto" data-id-voto="firma" data-tipo="tre" data-col="lato destro|lato sinistro" data-voci="La musica · D neuroscienziato, S TikTok|Il sonno · D chatbot, S insegnante|Lo sport · D TikTok, S neuroscienziato|La scrittura a mano · D insegnante, S chatbot" data-domanda="Chi ha dato 7 o più a questa frase? Al «Via!», mani in alto: prima il lato destro, poi il sinistro."></div>
+</section>
+
+<section class="slide scena" data-id="firma-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">Che cosa è successo</div>
+  <h2 class="senza-linea">I due lati hanno letto le stesse frasi. Cambiava solo la firma.</h2>
+  <div class="riquadri" style="--col:4">
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><b>Il neuroscienziato</b>Un titolo, un'università: l'autorità fa da scorciatoia. Non chiediamo «come lo sa?».</div>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><b>Il chatbot</b>C'è chi si fida perché «ha letto tutto», chi diffida a prescindere. In tutti e due i casi giudichiamo la firma.</div>
+    <div class="passo" style="--c:var(--p16-g-rosa)"><b>Il ragazzo su TikTok</b>La stessa frase vale di meno. Eppure potrebbe aver letto lo stesso studio.</div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><b>L'insegnante</b>L'esperienza conta. Ma trent'anni di esperienza non sono un esperimento.</div>
+  </div>
+  <div class="dato passo">Nel 1951 lo stesso articolo, firmato da una rivista scientifica o da un giornale popolare, convinceva di più con la prima firma. <b>La firma pesa più del contenuto.</b></div>
+  <p class="fonte">Per chi vuole approfondire: C. I. Hovland e W. Weiss (1951), Public Opinion Quarterly.</p>
+</section>
+
+<section class="slide scena" data-id="consigli-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">Come stanno le cose</div>
+  <h2 class="senza-linea">Tre raccomandazioni su cinque erano false o senza fonte</h2>
+  <div class="esiti">
+    <div class="passo no"><i>1</i><b>Falsa</b>Gli studi che insegnano lo stesso argomento nello stile «giusto» e in quello «sbagliato» non trovano differenze.</div>
+    <div class="passo no"><i>2</i><b>Senza fonte</b>Viene da un rapporto commerciale: chi ha cercato lo studio non l'ha trovato.</div>
+    <div class="passo no"><i>3</i><b>Inventata</b>Lo studio di Harvard non esiste. E rileggere è uno dei modi meno efficaci di studiare.</div>
+    <div class="passo si"><i>4</i><b>Vera</b>Interrogarsi da soli è tra le tecniche che funzionano meglio.</div>
+    <div class="passo si"><i>5</i><b>Vera</b>Lo studio distribuito nel tempo rende più di quello concentrato.</div>
+  </div>
+  <div class="dato passo">Lo stesso testo l'hanno letto <b>anche i nostri prof</b>: in tanti si sono fatti convincere dalla 2 e dalla 3 più che dalla 4 e dalla 5. Un testo plausibile convince tutti.</div>
+  <p class="fonte">Per chi vuole approfondire: H. Pashler e colleghi (2008); BBC More or Less (2017); J. Dunlosky e colleghi (2013).</p>
 </section>
 
 <section class="slide scena" data-id="perche-convince" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -1330,6 +1363,14 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   <h2>Il DOPO, e una riga solo tua</h2>
   <ol class="elenco"><li><b>Di nuovo:</b> su 100 insegnanti inglesi, quanti credono che usiamo solo il 10% del cervello? Il numero e quanto sei sicuro.</li><li><b>Una cosa</b> che oggi ho capito di me.</li></ol>
   <div class="mf" data-z="6"></div>
+</section>
+
+<section class="slide scena centro" data-id="risposta" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">La risposta</div>
+  <div class="numerone"><b data-fino="48">0</b><span>su 100 insegnanti inglesi (e 46 su 100 olandesi)</span></div>
+  <p class="consegna passo centrato">Usiamo tutto il cervello, anche se non tutto nello stesso momento. Il mito del 10% è falso, ma <b>suona bene, si ripete</b>, e lo hanno raccontato anche film famosi.</p>
+  <p class="consegna passo centrato">E prima di crederci, le quattro domande: <b>chi</b> ha misurato? <b>Come</b>? (Un questionario a 137 insegnanti inglesi e 105 olandesi, che avevano scelto di rispondere.) <b>Chi altro</b> lo trova? <b>Che cosa ci guadagna</b>?</p>
+  <p class="fonte">S. Dekker, N. C. Lee, P. Howard-Jones e J. Jolles (2012), Frontiers in Psychology.</p>
 </section>
 
 <section class="slide scena centro" data-id="fine" data-peso="2" data-rumore="spento" data-fase="tutti">
