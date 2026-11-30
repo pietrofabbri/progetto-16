@@ -868,7 +868,7 @@ section[data-id="firma-1"]{overflow:hidden}
 .fumetti b{position:absolute;font-size:clamp(20px,2.6vw,48px);opacity:0;color:var(--c)}
 
 /* ===== v7 (4/11 sera): recap, titolo, foglietto a zone, fonte, metodi, vero-giusto-utile ===== */
-.recap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1vw;perspective:1200px;margin-top:3vh}
+.recap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1vw;perspective:1200px;margin-top:3vh}
 .recap>div{position:relative;border-radius:18px;padding:5vh 1vw 2vh;border:3px solid var(--c);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,var(--p16-notte)),var(--p16-notte));display:flex;flex-direction:column;gap:1vh;font-size:clamp(14px,1.2vw,23px);line-height:1.3;box-shadow:0 0 0 0 var(--c)}
 .recap>div i{position:absolute;top:-3.4vh;left:1vw;font-style:normal;font-weight:700;font-size:clamp(40px,4.5vw,86px);color:var(--c);text-shadow:0 0 24px var(--c);line-height:1}
 .recap>div b{font-size:1.25em;color:var(--c)}
@@ -1030,20 +1030,21 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   <h2 class="senza-linea">Tutti in cerchio. Oggi niente gruppi.</h2>
   <div class="riquadri" style="--col:3">
     <div class="passo" style="--c:var(--p16-g-arancio)"><b>Il maccherone</b>Parla chi ce l'ha. Si può sempre passare.</div>
-    <div class="passo" style="--c:var(--p16-g-verde)"><b>Idee, non persone</b>Nessuna risposta è sbagliata: oggi conta quello che pensate.</div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><b>Idee, non persone</b>Tutte le idee sono benvenute: oggi conta quello che pensate.</div>
     <div class="passo" style="--c:var(--p16-g-viola)"><b>Il barattolo</b>Se lo schermo si ferma: silenzio, un respiro.</div>
   </div>
 </section>
 
 <section class="slide scena" data-id="recap" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Le puntate precedenti · → una alla volta</div>
-  <h2 class="senza-linea">Cinque incontri, cinque scoperte</h2>
+  <h2 class="senza-linea">Sei incontri, sei scoperte</h2>
   <div class="recap">
     <div class="passo" style="--c:var(--p16-g-giallo)"><i>1</i><svg class="rc-scena" viewBox="0 0 160 70"><path class="torcia" d="M8 62 L70 14 L96 30 Z"/><g class="carte6"><rect x="58" y="8" width="20" height="28" rx="3"/><rect x="82" y="8" width="20" height="28" rx="3"/><rect x="106" y="8" width="20" height="28" rx="3"/><rect x="70" y="38" width="20" height="28" rx="3"/><rect x="94" y="38" width="20" height="28" rx="3"/><rect x="118" y="38" width="20" height="28" rx="3"/></g><text x="68" y="27" class="r">K♥</text><text x="92" y="27">J♠</text><text x="116" y="27" class="r">Q♦</text><text x="80" y="57">K♣</text><text x="104" y="57" class="r">J♥</text><text x="128" y="57">Q♠</text><circle cx="8" cy="62" r="5" class="lampo"/></svg><b>Il cervello indovina</b><span>Le sei carte: ognuno ha illuminato la sua. Il cervello non fotografa: riassume e indovina.</span></div>
     <div class="passo" style="--c:var(--p16-g-rosso)"><i>2</i><svg class="rc-scena" viewBox="0 0 160 70"><circle cx="40" cy="38" r="24" class="tratto"/><path d="M40 38 L54 24 M34 8 h12 M40 8 v6" class="tratto"/><path class="lancetta" d="M40 38 L40 20"/><g class="occhio" transform="translate(96,22)"><path d="M0 8 Q14 -6 28 8 Q14 22 0 8Z" class="tratto"/><circle cx="14" cy="8" r="4" class="pieno"/></g><g class="occhio" transform="translate(116,44)"><path d="M0 8 Q14 -6 28 8 Q14 22 0 8Z" class="tratto"/><circle cx="14" cy="8" r="4" class="pieno"/></g><text x="80" y="66" class="piccolo">!!</text></svg><b>Sotto pressione</b><span>Domande lampo nel rumore, enigmi con gli occhi addosso: decidiamo peggio, e non ce ne accorgiamo.</span></div>
     <div class="passo" style="--c:var(--p16-g-verde)"><i>3</i><svg class="rc-scena" viewBox="0 0 160 70"><g class="lampadina"><path d="M30 12a14 14 0 0 0-9 25v6h18v-6a14 14 0 0 0-9-25z" class="tratto"/><path d="M24 50h12" class="tratto"/></g><path d="M52 34 h30 m-8 -7 l8 7 -8 7" class="tratto freccia"/><path d="M98 20 h32 l-5 44 h-22 z" class="tratto"/><path d="M101 36 h26 l-3 26 h-20 z" class="pieno succo"/><circle cx="118" cy="14" r="2" class="pieno bolla"/><circle cx="110" cy="8" r="1.5" class="pieno bolla"/></svg><b>Il pilota automatico</b><span>Prima la luce, poi il succo: il cervello impara ad aspettarsi il premio. Così nascono le abitudini.</span></div>
     <div class="passo" style="--c:var(--p16-g-azzurro)"><i>4</i><svg class="rc-scena" viewBox="0 0 160 70"><rect x="30" y="6" width="100" height="58" rx="6" class="tratto piazza"/><g transform="translate(66,28)" class="bici"><circle cx="6" cy="12" r="6" class="tratto"/><circle cx="26" cy="12" r="6" class="tratto"/><path d="M6 12 L12 2 H22 L26 12 M12 2 L16 12 H6" class="tratto"/></g><g class="occhi4"><circle cx="30" cy="6" r="5"/><circle cx="130" cy="6" r="5"/><circle cx="30" cy="64" r="5"/><circle cx="130" cy="64" r="5"/></g><path d="M34 10 L70 34 M126 10 L92 34 M34 60 L70 44 M126 60 L92 44" class="sguardo"/></svg><b>La bici gialla</b><span>Ognuno vedeva la piazza da un punto diverso, con informazioni diverse. Furto o regalo? B o 13?</span></div>
     <div class="passo" style="--c:var(--p16-g-viola)"><i>5</i><svg class="rc-scena" viewBox="0 0 160 70"><rect x="54" y="4" width="52" height="62" rx="7" class="tratto"/><path d="M58 52 c8 -4 36 -4 44 0" class="tratto acqua"/><g class="luci"><circle cx="62" cy="40" r="2.6"/><circle cx="70" cy="34" r="2.6"/><circle cx="78" cy="28" r="2.6"/><circle cx="86" cy="22" r="2.6"/><circle cx="94" cy="16" r="2.6"/></g><text x="112" y="24" class="piccolo">48.000</text><text x="8" y="40" class="piccolo">?!</text></svg><b>Le luci sul Po</b><span>Un video, 48.000 condivisioni, quattro spiegazioni. Vale quella che dice che cosa la smentirebbe.</span></div>
+    <div class="passo" style="--c:var(--p16-g-rosa)"><i>5 bis</i><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="10" y="12" width="100" height="56" rx="10" style="fill:none;stroke:var(--p16-g-rosa);stroke-width:5"/><path d="M60 12 L66 30 L54 44 L68 60 L62 68" style="fill:none;stroke:var(--p16-g-giallo);stroke-width:4;stroke-linecap:round"/></svg><b>Dov'è la crepa?</b><span>Sette frasi solide, sette difetti. E «sonno», la parola che non c'era: anche quando siamo sicuri, conviene controllare.</span></div>
   </div>
   <div class="dato passo">La verità non è una sola. <b>Ma allora di che cosa ci possiamo fidare?</b></div>
 </section>
@@ -1101,13 +1102,25 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
 </section>
 
 <section class="slide scena" data-id="firma-come" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="60">
-  <div class="occhiello">Esperimento 1 · da soli · 1 minuto</div>
-  <h2 class="senza-linea">Quanto sei d'accordo con ogni frase, da 0 a 10?</h2>
-  <ol class="frasi4">
-    <li class="passo">«Chi studia con la musica nelle cuffie ricorda meno.»</li>
-    <li class="passo">«Dormire meno di sette ore peggiora i voti.»</li>
-    <li class="passo">«Chi fa sport la mattina si concentra meglio a scuola.»</li>
-    <li class="passo">«Scrivere a mano aiuta a ricordare più che scrivere al computer.»</li>
+  <div class="occhiello">Esperimento 1 · <b>lato destro</b> del Sommo: guardate · <b>lato sinistro</b>: occhi chiusi · 1 minuto</div>
+  <h2 class="senza-linea">Lato destro: quanto sei d'accordo con ogni frase, da 0 a 10?</h2>
+  <ol class="frasi4 firmate">
+    <li class="passo">«Chi studia con la musica nelle cuffie ricorda meno.»<b>un neuroscienziato dell'Università di Padova</b></li>
+    <li class="passo">«Dormire meno di sette ore peggiora i voti.»<b>un chatbot di intelligenza artificiale</b></li>
+    <li class="passo">«Chi fa sport la mattina si concentra meglio a scuola.»<b>un ragazzo di 17 anni, su TikTok</b></li>
+    <li class="passo">«Scrivere a mano aiuta a ricordare più che scrivere al computer.»<b>un insegnante con trent'anni di esperienza</b></li>
+  </ol>
+  <div class="mf" data-z="2"></div>
+</section>
+
+<section class="slide scena" data-id="firma-1" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="60">
+  <div class="occhiello">Esperimento 1 · adesso il contrario: <b>lato sinistro</b> guarda · <b>lato destro</b>: occhi chiusi · 1 minuto</div>
+  <h2 class="senza-linea">Lato sinistro: quanto sei d'accordo con ogni frase, da 0 a 10?</h2>
+  <ol class="frasi4 firmate">
+    <li class="passo">«Chi studia con la musica nelle cuffie ricorda meno.»<b>un ragazzo di 17 anni, su TikTok</b></li>
+    <li class="passo">«Dormire meno di sette ore peggiora i voti.»<b>un insegnante con trent'anni di esperienza</b></li>
+    <li class="passo">«Chi fa sport la mattina si concentra meglio a scuola.»<b>un neuroscienziato dell'Università di Padova</b></li>
+    <li class="passo">«Scrivere a mano aiuta a ricordare più che scrivere al computer.»<b>un chatbot di intelligenza artificiale</b></li>
   </ol>
   <div class="mf" data-z="2"></div>
 </section>
@@ -1131,21 +1144,9 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   <div class="voto" data-id-voto="raccomandazioni" data-tipo="uno" data-col="F (falsa)" data-voci="Studia nel tuo stile|Massimo otto secondi|Rileggi tre volte|Interrogati da solo|Spezza lo studio" data-domanda="Chi ha scritto F? Al «Via!», mani in alto."></div>
 </section>
 
-<section class="slide scena" data-id="firma-1" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="90">
-  <div class="occhiello">Esperimento 1, seconda parte · da soli · 1 minuto e mezzo</div>
-  <h2 class="senza-linea">Le quattro frasi di prima, in un altro ordine, con chi le ha dette. Da 0 a 10.</h2>
-  <ol class="frasi4 firmate">
-    <li class="passo">«Chi fa sport la mattina si concentra meglio a scuola.»<b>un ragazzo di 17 anni, su TikTok</b></li>
-    <li class="passo">«Scrivere a mano aiuta a ricordare più che scrivere al computer.»<b>un insegnante con trent'anni di esperienza</b></li>
-    <li class="passo">«Chi studia con la musica nelle cuffie ricorda meno.»<b>un neuroscienziato dell'Università di Padova</b></li>
-    <li class="passo">«Dormire meno di sette ore peggiora i voti.»<b>un chatbot di intelligenza artificiale</b></li>
-  </ol>
-  <div class="mf" data-z="4"></div>
-</section>
-
 <section class="slide scena" data-id="firma-mani" data-peso="3" data-rumore="spento" data-fase="tutti">
-  <div class="occhiello">Adesso girate il foglietto: zona 2 contro zona 4 · → una frase alla volta</div>
-  <div class="voto" data-id-voto="firma" data-tipo="tre" data-col="più basso|uguale|più alto" data-voci="La musica · il neuroscienziato|Il sonno · il chatbot|Lo sport · il ragazzo su TikTok|La scrittura a mano · l'insegnante" data-domanda="Il voto con la firma è più basso, uguale o più alto? Al «Via!», mani in alto: tre giri."></div>
+  <div class="occhiello">Zona 2 del foglietto · una frase alla volta · prima il lato destro (D), poi il sinistro (S)</div>
+  <div class="voto" data-id-voto="firma" data-tipo="tre" data-col="lato destro|lato sinistro" data-voci="La musica · D neuroscienziato, S TikTok|Il sonno · D chatbot, S insegnante|Lo sport · D TikTok, S neuroscienziato|La scrittura a mano · D insegnante, S chatbot" data-domanda="Chi ha dato 7 o più a questa frase? Al «Via!», mani in alto: prima il lato destro, poi il sinistro."></div>
 </section>
 
 <section class="slide scena" data-id="perche-convince" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -1174,7 +1175,7 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
 </section>
 
 <section class="slide scena" data-id="fonte-4" data-peso="3" data-rumore="spento" data-fase="tutti">
-  <div class="occhiello">La fonte · quattro domande da fare a ogni informazione · → una alla volta</div>
+  <div class="occhiello">La fonte · la cassetta degli attrezzi del 5 bis, applicata a chi parla · → una alla volta</div>
   <h2 class="senza-linea">Una fonte è affidabile se regge a quattro domande</h2>
   <div class="quattro-d">
     <div class="passo" style="--c:var(--p16-g-giallo)"><i>CHI?</i><b>Chi l'ha visto o misurato per primo?</b><span>La fonte prima, non l'ultimo che l'ha ripetuto.</span></div>
@@ -1275,13 +1276,13 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
 </section>
 
 <section class="slide" data-id="ia-voce" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="90" data-timer-auto>
-  <div class="occhiello">Da soli · 1 minuto e mezzo · sotto le crocette</div>
+  <div class="occhiello">Da soli · 1 minuto e mezzo · zona 4 del foglietto</div>
   <h2>Due righe per la scuola</h2>
   <div class="ia-righe">
     <div class="passo" style="--c:var(--p16-g-verde)"><i>1</i>Una regola sull'IA che vorrei nella mia scuola.</div>
     <div class="passo" style="--c:var(--p16-g-azzurro)"><i>2</i>Una cosa che vorrei che i prof sapessero su come usiamo l'IA.</div>
   </div>
-  <div class="mf" data-z="5"></div>
+  <div class="mf" data-z="4"></div>
 </section>
 
 <section class="slide scena domanda-s" data-id="d-firma" data-peso="3" data-rumore="discussione" data-fase="tutti">
@@ -1294,26 +1295,6 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   </div>
 </section>
 
-<section class="slide scena domanda-s" data-id="d-esperti" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Chi è un esperto, per voi?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Una laurea, vent'anni di mestiere o un milione di follower: chi vince su una domanda di salute?</div>
-    <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>2</i>Un campione di calcio parla di vaccini in televisione: la sua fama vale anche fuori dal campo?</div>
-    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Un nonno ripara qualsiasi motorino senza un diploma: è un esperto?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-fonte" data-peso="3" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Una fonte che ammette i suoi errori è più affidabile di una che non sbaglia mai?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>Le riviste scientifiche ritirano ogni anno molti articoli sbagliati: è il segno che la scienza non funziona, o che funziona?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Un giornale pubblica la correzione in piccolo, a pagina 30: correggersi basta, se quasi nessuno la vede?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Fino al 2006 Plutone era un pianeta: chi lo insegnava diceva il falso?</div>
-  </div>
-</section>
-
 <section class="slide scena domanda-s" data-id="d-sicuro" data-peso="2" data-rumore="discussione" data-fase="tutti">
   <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
   <h2 class="domanda-grande">Preferiamo chi è sicuro o chi ha ragione?</h2>
@@ -1321,36 +1302,6 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
     <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Un meteo dice «70% di pioggia», un altro «domani piove». Non piove: chi ha sbagliato?</div>
     <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>2</i>In un colloquio di lavoro, «non lo so» vi fa scartare. E se lo dice un chirurgo prima di operare?</div>
     <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Un chatbot scrive con lo stesso tono sicuro una cosa vera e una inventata: se il tono è identico, che cosa ci resta per distinguerle?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-certo" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">C'è qualcosa di cui siete sicuri al 100%? Come fate a saperlo?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>1</i>Domani il sole sorgerà: lo sapete, o lo prevedete?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>2</i>La nostra data di nascita: l'avete verificata voi, o vi fidate di chi ve l'ha detta?</div>
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>3</i>Una cosa vista con i nostri occhi è sicura? Ripensate al B e al 13.</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-vero" data-peso="3" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Una cosa falsa può essere utile?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>1</i>Babbo Natale: una bugia raccontata ai bambini per anni, a fin di bene. Utile, giusta, o tutte e due?</div>
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>2</i>Al contrario: una foto vera e imbarazzante di un compagno è giusto pubblicarla solo perché è vera?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Un portafortuna non funziona, ma prima della verifica vi calma: vale la pena tenerlo?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-gruppo" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Se tutti intorno a te ci credono, è più facile crederci?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>1</i>Nella chat di classe gira una notizia: chi ha il coraggio di scrivere per primo «fonte?»</div>
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>2</i>Durante le mani alzate di oggi, qualcuno ha guardato i compagni prima di alzare la sua?</div>
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>3</i>Il pubblico ride in sottofondo alle battute di una serie: le battute diventano più divertenti?</div>
   </div>
 </section>
 
@@ -1374,46 +1325,6 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   </div>
 </section>
 
-<section class="slide scena domanda-s" data-id="d-cambiare" data-peso="3" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Che cosa dovrebbe succedere per farvi cambiare idea su una cosa a cui tenete?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>1</i>Se non riuscite a immaginare niente che vi farebbe cambiare idea, la nostra idea è più forte o più debole?</div>
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>2</i>Si cambia idea più facilmente da soli o davanti a tutti? Perché?</div>
-    <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>3</i>Tra la zona 2 e la zona 4 del foglietto qualcuno ha cambiato voto per una firma: è cambiare idea, o farsi influenzare?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-disaccordo" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Due esperti seri dicono cose opposte. Come scegliete?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Contate quanti esperti stanno da una parte e quanti dall'altra?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Guardate chi ha meno da guadagnare dalla sua risposta?</div>
-    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Oppure aspettate: «non lo so ancora» è una risposta accettabile, quando bisogna decidere?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="d-scuola" data-peso="1" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Fino a che punto fidarsi del libro di scuola e del prof?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>Trovate un errore nel libro di testo: lo dite in classe o lasciate perdere?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Chiedere a un prof «come lo sa?»: maleducazione o spirito critico?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Oggi il Sommo vi ha mostrato studi e numeri: quanti ne avete controllati?</div>
-  </div>
-</section>
-
-<section class="slide scena domanda-s" data-id="nostri-dati" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · i numeri che abbiamo prodotto oggi</div>
-  <h2 class="domanda-grande">Oggi abbiamo contato le mani. Che cosa ci dicono questi numeri, e che cosa no?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Eravamo una classe, in un giorno, in una scuola: i nostri conteggi direbbero qualcosa su tutti gli studenti d'Italia?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>2</i>Abbiamo contato che cosa diciamo che lasceremmo fare a un chatbot. È uguale a quello che facciamo a casa?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>Le mani si alzano davanti a tutti: se avessimo votato in segreto, i numeri sarebbero stati diversi?</div>
-  </div>
-</section>
-
 <section class="slide" data-id="dopo" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="90" data-timer-auto>
   <div class="occhiello">Da soli · 1 minuto e mezzo</div>
   <h2>Il DOPO, e una riga solo tua</h2>
@@ -1425,6 +1336,68 @@ section[data-id="delega"] .dato{max-width:56vw;align-self:flex-start;font-size:c
   <div class="occhiello">Fine</div>
   <h2 class="senza-linea">La prossima volta che una frase vi convince: chi l'ha detto? Come lo sa? Chi altro lo conferma?</h2>
   <p class="consegna">Foglietti alla cattedra. Quello che avete scritto, senza nomi, arriverà ai prof e a chi scrive il regolamento sull'IA.</p>
+</section>
+
+<!-- ================= DOMANDE DI RISERVA (se avanza tempo) ================= -->
+
+<section class="slide scena domanda-s" data-id="d-esperti" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Chi è un esperto, per voi?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Una laurea, vent'anni di mestiere o un milione di follower: chi vince su una domanda di salute?</div>
+    <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>2</i>Un campione di calcio parla di vaccini in televisione: la sua fama vale anche fuori dal campo?</div>
+    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Un nonno ripara qualsiasi motorino senza un diploma: è un esperto?</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-fonte" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Una fonte che ammette i suoi errori è più affidabile di una che non sbaglia mai?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>Le riviste scientifiche ritirano ogni anno molti articoli sbagliati: è il segno che la scienza non funziona, o che funziona?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Un giornale pubblica la correzione in piccolo, a pagina 30: correggersi basta, se quasi nessuno la vede?</div>
+    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Fino al 2006 Plutone era un pianeta: chi lo insegnava diceva il falso?</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-certo" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">C'è qualcosa di cui siete sicuri al 100%? Come fate a saperlo?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>1</i>Domani il sole sorgerà: lo sapete, o lo prevedete?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>2</i>La nostra data di nascita: l'avete verificata voi, o vi fidate di chi ve l'ha detta?</div>
+    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>3</i>Una cosa vista con i nostri occhi è sicura? Ripensate al B e al 13.</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-disaccordo" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Due esperti seri dicono cose opposte. Come scegliete?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Contate quanti esperti stanno da una parte e quanti dall'altra?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Guardate chi ha meno da guadagnare dalla sua risposta?</div>
+    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Oppure aspettate: «non lo so ancora» è una risposta accettabile, quando bisogna decidere?</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-scuola" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Fino a che punto fidarsi del libro di scuola e del prof?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>Trovate un errore nel libro di testo: lo dite in classe o lasciate perdere?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Chiedere a un prof «come lo sa?»: maleducazione o spirito critico?</div>
+    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Oggi il Sommo vi ha mostrato studi e numeri: quanti ne avete controllati?</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="nostri-dati" data-peso="1" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · In cerchio · i numeri che abbiamo prodotto oggi</div>
+  <h2 class="domanda-grande">Oggi abbiamo contato le mani. Che cosa ci dicono questi numeri, e che cosa no?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Eravamo una classe, in un giorno, in una scuola: i nostri conteggi direbbero qualcosa su tutti gli studenti d'Italia?</div>
+    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>2</i>Abbiamo contato che cosa diciamo che lasceremmo fare a un chatbot. È uguale a quello che facciamo a casa?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>Le mani si alzano davanti a tutti: se avessimo votato in segreto, i numeri sarebbero stati diversi?</div>
+  </div>
 </section>
 
 <!-- ================= FUORI PROGRAMMA (se avanza tempo) ================= -->
@@ -2755,7 +2728,7 @@ window.P16_PALETTE = {
 
   // ---------- il foglietto a zone: la zona di oggi lampeggia (davanti 1-3, dietro 4-7)
   {
-    const Z = [[1, "PRIMA", "un numero e quanto sei sicuro"], [2, "Quattro frasi", "un voto da 0 a 10 per frase"], [3, "Raccomandazioni", "V o F, da 1 a 5"], [4, "Le frasi firmate", "di nuovo un voto da 0 a 10"], [5, "Il chatbot", "otto righe, due crocette (A e B); sotto, due righe per la scuola"], [6, "DOPO", "di nuovo il numero e quanto sei sicuro"], [7, "Una cosa di me", "che oggi ho capito"]];
+    const Z = [[1, "PRIMA", "un numero e quanto sei sicuro"], [2, "Quattro frasi", "il tuo lato (D o S) e un voto da 0 a 10 per frase"], [3, "Raccomandazioni", "V o F, da 1 a 5"], [4, "Per la scuola", "due righe sull'IA"], [5, "Il chatbot", "otto righe, due crocette (A e B)"], [6, "DOPO", "di nuovo il numero e quanto sei sicuro"], [7, "Una cosa di me", "che oggi ho capito"]];
     const CZ = ["--p16-g-giallo", "--p16-g-rosso", "--p16-g-verde", "--p16-g-azzurro", "--p16-g-viola", "--p16-g-arancio", "--p16-g-rosa"];
     document.querySelectorAll(".mf").forEach(m => {
       const on = (m.dataset.z || "0").split(",").map(Number), tutte = on.includes(0), z = n => n === 6 && on.includes(6) ? [6, 7] : [n];
