@@ -1027,6 +1027,58 @@ section[data-id^="firma-"] .frasi4.firmate{font-size:clamp(18px,min(2vw,3.4vh),3
 section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{max-width:calc(100% - 300px)}
 .bici-due .ora{font-size:.9em}
 .recap>div>span,.catena>div>span,.catena>div>em.bollo,.scala-m>div>span,.gara-tre>div>span,.gara-tre>div>b{font-size:max(1em,18px)}
+
+/* 1/12: il respiro che frena il cuore (nuova slide) */
+.rc-scena{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:2.5vw;align-items:center;flex:1 1 auto;min-height:0;margin:.5vh 0 1vh}
+.rc-fig{display:flex;flex-direction:column;align-items:center;gap:1.2vh}
+.rc-svg{width:min(27vh,21vw);height:auto;overflow:visible}
+.rc-cervello{fill:color-mix(in srgb,var(--p16-g-rosa) 22%,transparent);stroke:var(--p16-g-rosa);stroke-width:4}
+.rc-nervo{fill:none;stroke:color-mix(in srgb,var(--p16-g-giallo) 35%,transparent);stroke-width:6;stroke-linecap:round}
+.rc-scintilla{stroke:var(--p16-g-giallo);stroke-dasharray:22 300;stroke-dashoffset:0;opacity:0;filter:drop-shadow(0 0 8px var(--p16-g-giallo))}
+.rc-polmone{fill:color-mix(in srgb,var(--p16-g-azzurro) 25%,transparent);stroke:var(--p16-g-azzurro);stroke-width:4;transform-box:fill-box;transform-origin:center}
+.rc-cuore{fill:var(--p16-g-rosso);transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 14px color-mix(in srgb,var(--p16-g-rosso) 70%,transparent))}
+.rc-alone{transform-box:fill-box;transform-origin:center;opacity:.8}
+.rc-et{fill:var(--p16-carta);font-size:15px;opacity:.75;letter-spacing:.06em}.rc-et-n{fill:var(--p16-g-giallo);opacity:1}
+.rc-fase{display:flex;flex-direction:column;align-items:center;gap:.3vh;text-align:center}
+.rc-verbo{font-size:clamp(24px,min(2.4vw,4.2vh),46px);color:var(--p16-g-azzurro);transition:color .4s}
+.rc-batt{font-size:clamp(17px,min(1.5vw,2.7vh),28px);opacity:.9}
+.rc-fig.espira .rc-verbo{color:var(--p16-g-giallo)}
+.rc-fig.espira .rc-scintilla{opacity:1;animation:rc-corre 1.1s linear infinite}
+@keyframes rc-corre{from{stroke-dashoffset:0}to{stroke-dashoffset:-322}}
+.rc-passi{font-size:clamp(15px,min(1.4vw,2.45vh),27px);gap:1vh}
+section[data-id="respiro-cuore"] .dato{font-size:clamp(15px,min(1.4vw,2.5vh),27px);padding:1.2vh 1.6vw}
+section[data-id="respiro-cuore"] .dato b{font-size:1.25em}
+section[data-id="respiro-cuore"]>h2{margin-bottom:0}
+/* 22: il ponte che lega il titolo alla lezione */
+.ponte{margin:-.4vh 0 1vh;font-size:clamp(17px,min(1.5vw,2.7vh),28px);max-width:62em;opacity:.95}
+.ponte b{color:var(--p16-g-giallo)}
+/* 24: schemino della zona 5 */
+.schemino{background:var(--p16-bianco);border:3px dashed var(--p16-inchiostro);border-radius:14px;padding:1.2vh 1vw;font-size:clamp(14px,min(1.15vw,2.1vh),22px)}
+.schemino .sch-tit{font-weight:700;margin-bottom:.6vh}
+.schemino table{border-collapse:collapse;width:100%}
+.schemino th,.schemino td{border:1.5px solid var(--p16-linea);padding:.25vh .6vw;text-align:center}
+.schemino th{background:var(--p16-inchiostro);color:var(--p16-carta)}
+.schemino td.es{color:var(--p16-g-blu);font-style:italic;font-weight:700}
+.schemino .sch-nota{margin-top:.6vh;color:var(--p16-grigio);font-size:.9em}
+section[data-id="delega"] .due-dom{gap:1.2vh}
+section[data-id="delega"]>h2{font-size:clamp(26px,min(2.6vw,4.6vh),50px);max-width:calc(100% - 330px)}
+section[data-id="delega"] .delega-due{margin-bottom:1.5vh}
+section[data-id="delega"] .dato{font-size:clamp(15px,min(1.4vw,2.5vh),26px);padding:1.1vh 1.6vw}
+section[data-id="delega"] .dato b{font-size:1.2em}
+section[data-id="delega"] .due-dom>div.ab{padding:1.2vh 1vw;display:flex;flex-direction:column;gap:.8vh}
+section[data-id="delega"] .due-dom>div.ab span{display:block;color:var(--p16-grigio);font-size:.85em}
+/* 1/12: l'occhiello va a capo prima del cartellino in alto a destra (e del cronometro) */
+.slide>.occhiello{max-width:calc(100% - 290px)}
+/* 1/12: un po' più pirotecnico, solo la forma */
+@keyframes p6-pulsa-bordo{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c,var(--p16-g-giallo)) 70%,transparent)}100%{box-shadow:0 0 0 20px transparent}}
+@keyframes p6-galleggia{50%{transform:translateY(-6px)}}
+@keyframes p6-titolo-luce{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 26px color-mix(in srgb,var(--p16-g-giallo) 40%,transparent)}}
+.pausa-tre>div.passo.visto,.quattro-d>div.passo.visto,.vgu>div.passo.visto,.esiti>div.passo.visto,.catena>div.passo.visto,.gara-tre>div.passo.visto{animation:p6-pulsa-bordo 1s ease-out}
+.slide.attiva .stimolo{animation:p6-galleggia 4s ease-in-out infinite}
+.slide.attiva .stimolo:nth-child(2){animation-delay:.6s}.slide.attiva .stimolo:nth-child(3){animation-delay:1.2s}
+.slide.attiva.domanda-s .domanda-grande{animation:p6-titolo-luce 3.5s ease-in-out infinite}
+.slide.attiva .rc-polmone{animation:none}
+@media (prefers-reduced-motion:reduce){.slide.attiva .stimolo,.slide.attiva.domanda-s .domanda-grande{animation:none}}
 </style>
 
 
@@ -1089,11 +1141,40 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   <h2 class="senza-linea">Il trucco dei campioni prima del tiro decisivo</h2>
   <div class="pausa-tre">
     <div class="passo" style="--c:var(--p16-g-arancio)"><svg viewBox="0 0 80 60" aria-hidden="true"><circle cx="40" cy="34" r="20" class="p6-tr"/><path d="M20 34 h40 M40 14 v40 M26 20 q14 14 0 28 M54 20 q-14 14 0 28" class="p6-tr"/></svg><b>Prima del tiro libero</b>Molti campioni, prima di tirare, fanno sempre la stessa cosa: un respiro lento. Il corpo si calma, la testa va sul tiro.</div>
-    <div class="passo" style="--c:var(--p16-g-azzurro)"><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M14 40 q12 -20 26 0 q12 20 26 0" class="p6-tr"/><path d="M60 30 l8 10 l-12 2" class="p6-tr"/></svg><b>L'aria che esce piano</b>Quando si espira lentamente, il cuore rallenta un poco. È il freno che il corpo ha già.</div>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M14 40 q12 -20 26 0 q12 20 26 0" class="p6-tr"/><path d="M60 30 l8 10 l-12 2" class="p6-tr"/></svg><b>L'aria che esce piano</b>Il cuore ha un freno: un nervo che parte dal cervello. Inspiri: il freno si allenta, il cuore accelera. Espiri piano: il freno stringe, il cuore rallenta. Vediamolo.</div>
     <div class="passo" style="--c:var(--p16-g-verde)"><svg viewBox="0 0 80 60" aria-hidden="true"><rect x="22" y="10" width="36" height="44" rx="6" class="p6-tr"/><path d="M30 22 h20 M30 32 h20 M30 42 h12" class="p6-tr"/></svg><b>Si porta ovunque</b>Prima di una verifica, di un'interrogazione, prima di rispondere a un messaggio che ti ha fatto arrabbiare.</div>
   </div>
-  <div class="dato passo">Trenta secondi, occhi aperti. Nessuno ti guarda, nessuno ti giudica: <b>se non ti va, stai solo seduto in silenzio.</b></div>
+  <div class="dato passo">Non è magia e non è una moda: è <b>il corpo che hai già</b>. Trenta secondi, e la testa torna tua.</div>
   <p class="fonte">A. Zaccaro e colleghi (2018), Frontiers in Human Neuroscience: che cosa fa al corpo il respiro lento.</p>
+</section>
+
+<section class="slide scena" data-id="respiro-cuore" data-peso="3" data-rumore="spento" data-fase="tutti">
+  <div class="occhiello">Come funziona · il respiro che frena il cuore · → passo per passo</div>
+  <h2 class="senza-linea">Il cuore ha un freno. E il respiro lo comanda.</h2>
+  <div class="rc-scena">
+    <div class="rc-fig" aria-hidden="true">
+      <svg viewBox="0 0 300 330" class="rc-svg">
+        <defs><radialGradient id="rc-alone"><stop offset="0" stop-color="var(--p16-g-rosso)" stop-opacity=".55"/><stop offset="1" stop-color="var(--p16-g-rosso)" stop-opacity="0"/></radialGradient></defs>
+        <path class="rc-cervello" d="M110 58 C 96 30 140 14 154 30 C 168 12 214 26 204 54 C 226 62 222 96 196 100 C 190 116 160 118 150 104 C 136 118 104 112 104 94 C 82 92 84 62 110 58 Z"/>
+        <path class="rc-nervo" d="M152 104 C 150 140 170 160 160 190 C 152 214 150 226 156 240"/>
+        <path class="rc-nervo rc-scintilla" d="M152 104 C 150 140 170 160 160 190 C 152 214 150 226 156 240"/>
+        <circle class="rc-polmone" cx="80" cy="200" r="38"/><circle class="rc-polmone" cx="232" cy="200" r="38"/>
+        <circle class="rc-alone" cx="156" cy="262" r="58" fill="url(#rc-alone)"/>
+        <path class="rc-cuore" d="M156 296 C 120 270 106 252 112 236 C 118 220 140 218 156 236 C 172 218 194 220 200 236 C 206 252 192 270 156 296 Z"/>
+        
+      </svg>
+      <div class="rc-fase"><b class="rc-verbo">Inspira</b><span class="rc-batt">il cuore accelera</span></div>
+    </div>
+    <ol class="rip-passi rc-passi">
+      <li class="passo"><b>Il freno.</b> Dal cervello al cuore corre un nervo, il <b>vago</b>. Quando lavora, il cuore batte più piano.</li>
+      <li class="passo"><b>Inspiri.</b> Il freno si allenta: il cuore accelera un poco.</li>
+      <li class="passo"><b>Espiri.</b> Il freno stringe: il cuore rallenta. Succede a tutti, a ogni respiro, anche adesso. Si può misurare con un cardiofrequenzimetro.</li>
+      <li class="passo"><b>Il trucco.</b> Se l'aria esce lenta e lunga, il freno resta stretto più a lungo: circa sei respiri al minuto, e il battito diventa più regolare.</li>
+      <li class="passo"><b>A che cosa serve.</b> L'agitazione non sparisce, ma si abbassa il volume: abbastanza per pensare prima di reagire.</li>
+    </ol>
+  </div>
+  <div class="dato passo">Sotto pressione il corpo ci prova a mandare tutto su: <b>l'espirazione lenta è il pulsante per scendere</b>, e ce l'abbiamo sempre con noi.</div>
+  <p class="fonte">Il ritmo del cuore che segue il respiro: «aritmia sinusale respiratoria». A. Zaccaro e colleghi (2018), Frontiers in Human Neuroscience; P. M. Lehrer e R. Gevirtz (2014), Frontiers in Psychology. Lo schema è un esempio, non una misura.</p>
 </section>
 
 <section class="slide scena centro" data-id="pausa" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="30">
@@ -1209,7 +1290,7 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
 
 <section class="slide scena" data-id="fonte-4" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">La fonte · la cassetta degli attrezzi del 5 bis, applicata a chi parla · → una alla volta</div>
-  <h2 class="senza-linea">Una fonte è affidabile se regge a quattro domande</h2>
+  <h2 class="senza-linea">Una fonte è considerabile affidabile se regge a quattro domande</h2>
   <div class="quattro-d">
     <div class="passo" style="--c:var(--p16-g-giallo)"><i>CHI?</i><b>Chi l'ha visto o misurato per primo?</b><span>La fonte prima, non l'ultimo che l'ha ripetuto.</span></div>
     <div class="passo" style="--c:var(--p16-g-rosa)"><i>COME?</i><b>Come lo sa?</b><span>L'ha misurato, l'ha letto, l'ha sentito dire: non valgono uguale.</span></div>
@@ -1219,16 +1300,6 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   <div class="dato passo">Chiunque può sbagliare o mentire, anche un esperto. Ma se persone diverse, <b>ognuna per conto suo</b>, arrivano alla stessa cosa, è molto più probabile che sia vera.</div>
 </section>
 
-<section class="slide scena" data-id="bici" data-peso="3" data-rumore="spento" data-fase="tutti">
-  <div class="occhiello">Ricordate la bici gialla? · → passo per passo</div>
-  <h2 class="senza-linea">Lo stesso fatto, due verità?</h2>
-  <div class="bici-due">
-    <div class="passo bici-a"><span class="ora">sabato, ore 9.18</span><b>Un furgoncino porta via la bici gialla di Marta.</b><em class="timbro-f rosso">FURTO</em></div>
-    <div class="passo bici-b"><span class="ora">sabato, ore 18.00</span><b>La bici torna davanti al portone, rimessa a nuovo, con i palloncini.</b><em class="timbro-f verde">REGALO</em></div>
-    <div class="passo bici-c"><span class="ora">e il numero sul furgoncino?</span><b class="b13"><span>B</span><span>13</span></b><span class="pic">Tra le lettere delle insegne è una B. Tra i numeri è 13.</span></div>
-  </div>
-  <div class="dato passo">Il fatto era uno solo: <b>il significato cambiava con il contesto</b>. Ma la risposta giusta c'era, e l'abbiamo trovata mettendo insieme i pezzi.</div>
-</section>
 
 <section class="slide scena" data-id="metodi" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Allora tutto è relativo? No: ci sono dei metodi · → uno alla volta</div>
@@ -1258,8 +1329,9 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
 </section>
 
 <section class="slide scena" data-id="perche-delega" data-peso="3" data-rumore="spento" data-fase="tutti">
-  <div class="occhiello">Esperimento 2 · l'«effetto Google» · → passo per passo</div>
+  <div class="occhiello">Esperimento 2 · affidare la memoria a uno strumento: l'«effetto Google» · → passo per passo</div>
   <h2 class="senza-linea">Quanti numeri di telefono sai a memoria?</h2>
+  <p class="ponte">Pochi, perché li ricorda il telefono. Quando uno strumento ricorda per noi, la testa si riposa. Gli scienziati l'hanno messo alla prova: <b>e con un chatbot che scrive e riassume al posto nostro?</b></p>
   <div class="off-scena" id="off-scena">
     <div class="off-gruppo" data-g="salva"><b>Gruppo 1</b><span>«Il file verrà salvato»</span><div class="off-carte"></div><svg class="off-disco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h13l3 3v13H4z M8 4v5h8V4 M7 20v-7h10v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><div class="off-barra"><i></i></div></div>
     <div class="off-gruppo" data-g="cancella"><b>Gruppo 2</b><span>«Il file verrà cancellato»</span><div class="off-carte"></div><svg class="off-cestino" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><div class="off-barra"><i></i></div></div>
@@ -1297,10 +1369,16 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
       <li>Riassumere un capitolo di storia</li><li>Tradurre un testo in inglese</li><li>Fare la scaletta di un tema</li><li>Correggere l'ortografia di un testo</li>
       <li>Spiegarmi un esercizio che non ho capito</li><li>Scrivere la relazione di un'esperienza di laboratorio</li><li>Prepararmi domande per ripassare</li><li>Scrivere un messaggio difficile a un amico</li>
     </ol>
-    <div class="due-dom"><div><b>A.</b> Lo lascerei fare?<span>sì · in parte · no</span></div><div><b>B.</b> Saprei controllare se il risultato è giusto?<span>sì · no</span></div></div>
+    <div class="due-dom"><div class="ab"><div><b>A.</b> Lo lascerei fare? <span>sì · in parte · no</span></div><div><b>B.</b> Saprei controllare se il risultato è giusto? <span>sì · no</span></div></div>
+      <div class="schemino passo"><div class="sch-tit">Sul foglietto, zona 5: una riga per compito</div>
+        <table><tr><th>n.</th><th>A</th><th>B</th></tr>
+        <tr><td>1</td><td class="es">in parte</td><td class="es">sì</td></tr>
+        <tr><td>2</td><td class="es">no</td><td class="es">no</td></tr>
+        <tr><td>…</td><td></td><td></td></tr>
+        <tr><td>8</td><td></td><td></td></tr></table>
+        <div class="sch-nota">Il numero è quello del compito. In A: sì, in parte o no. In B: sì o no.</div></div></div>
   </div>
   <div class="dato passo"><b>Nessun giudizio.</b> Su questo siamo tutti alle prime armi, prof compresi. Anche la calcolatrice, in classe, una volta era vietata.</div>
-  <div class="mf" data-z="5"></div>
 </section>
 
 <section class="slide scena" data-id="delega-mani" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -1318,15 +1396,6 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   <div class="mf" data-z="4"></div>
 </section>
 
-<section class="slide scena domanda-s" data-id="d-firma" data-peso="3" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Crediamo ogni giorno a cose che non potremo mai controllare. Su che cosa si regge questa fiducia?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>1</i>Nessuno di noi ha mai visto un atomo, eppure ci crediamo. Perché agli atomi sì e all'oroscopo no?</div>
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>2</i>Saliamo su un aereo senza conoscere il pilota: ci fidiamo della persona o del sistema che l'ha controllata?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>La firma «ragazzo su TikTok» abbassava il voto: pregiudizio, o una scorciatoia ragionevole quando non c'è tempo per controllare?</div>
-  </div>
-</section>
 
 <section class="slide scena domanda-s" data-id="d-sicuro" data-peso="2" data-rumore="discussione" data-fase="tutti">
   <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
@@ -1338,19 +1407,10 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   </div>
 </section>
 
-<section class="slide scena domanda-s" data-id="d-delega" data-peso="3" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Che cosa affidereste volentieri a uno strumento, e che cosa vorreste saper fare da soli?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>1</i>Il navigatore ci porta ovunque: vale ancora la pena saper leggere una mappa?</div>
-    <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>2</i>Guardate i compiti con più mani alzate nel voto sul chatbot: che cosa hanno in comune?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>Un messaggio difficile a un amico, scritto con l'aiuto di una macchina: che cosa cambia per chi lo riceve?</div>
-  </div>
-</section>
 
 <section class="slide scena domanda-s" data-id="d-regola" data-peso="2" data-rumore="discussione" data-fase="tutti">
   <div class="occhiello">In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Se la regola della scuola sull'IA la scriveste voi, che cosa direbbe?</h2>
+  <h2 class="domanda-grande">Se il regolamento della scuola sull'IA lo scriveste voi, che cosa direbbe?</h2>
   <div class="stimoli">
     <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Vietare, permettere o insegnare a usarla: quale delle tre, e per quali compiti?</div>
     <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>2</i>Una regola uguale per tutte le materie, o diversa per l'inglese, la matematica, il laboratorio?</div>
@@ -1391,25 +1451,7 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   </div>
 </section>
 
-<section class="slide scena domanda-s" data-id="d-fonte" data-peso="1" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">Una fonte che ammette i suoi errori è più affidabile di una che non sbaglia mai?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>Le riviste scientifiche ritirano ogni anno molti articoli sbagliati: è il segno che la scienza non funziona, o che funziona?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosso)"><i>2</i>Un giornale pubblica la correzione in piccolo, a pagina 30: correggersi basta, se quasi nessuno la vede?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>3</i>Fino al 2006 Plutone era un pianeta: chi lo insegnava diceva il falso?</div>
-  </div>
-</section>
 
-<section class="slide scena domanda-s" data-id="d-certo" data-peso="1" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
-  <h2 class="domanda-grande">C'è qualcosa di cui siete sicuri al 100%? Come fate a saperlo?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>1</i>Domani il sole sorgerà: lo sapete, o lo prevedete?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>2</i>La nostra data di nascita: l'avete verificata voi, o vi fidate di chi ve l'ha detta?</div>
-    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>3</i>Una cosa vista con i nostri occhi è sicura? Ripensate al B e al 13.</div>
-  </div>
-</section>
 
 <section class="slide scena domanda-s" data-id="d-disaccordo" data-peso="1" data-rumore="discussione" data-fase="tutti">
   <div class="occhiello">Di riserva · In cerchio · 30 secondi per pensarci, poi si parla</div>
@@ -1431,15 +1473,6 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   </div>
 </section>
 
-<section class="slide scena domanda-s" data-id="nostri-dati" data-peso="1" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">Di riserva · In cerchio · i numeri che abbiamo prodotto oggi</div>
-  <h2 class="domanda-grande">Oggi abbiamo contato le mani. Che cosa ci dicono questi numeri, e che cosa no?</h2>
-  <div class="stimoli">
-    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Eravamo una classe, in un giorno, in una scuola: i nostri conteggi direbbero qualcosa su tutti gli studenti d'Italia?</div>
-    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>2</i>Abbiamo contato che cosa diciamo che lasceremmo fare a un chatbot. È uguale a quello che facciamo a casa?</div>
-    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>Le mani si alzano davanti a tutti: se avessimo votato in segreto, i numeri sarebbero stati diversi?</div>
-  </div>
-</section>
 
 <!-- ================= FUORI PROGRAMMA (se avanza tempo) ================= -->
 
@@ -1493,6 +1526,26 @@ section[data-id="firma-come"]>.occhiello,section[data-id="firma-1"]>.occhiello{m
   </ol>
   <p class="consegna passo centrato">Allora gli esperti non servono? Oppure servono per altro: spiegare il presente, non indovinare il futuro?</p>
   <p class="fonte">P. E. Tetlock (2005), Expert Political Judgment.</p>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-ia-mio" data-peso="2" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · in cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Se un'IA scrive un tema migliore del tuo, quel tema è ancora tuo?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-azzurro)"><i>1</i>L'idea è tua, le frasi sono sue: di chi è il voto?</div>
+    <div class="stimolo" style="--c:var(--p16-g-giallo)"><i>2</i>La calcolatrice fa i conti al posto nostro e non ci sembra di barare. Che cosa cambia con un testo?</div>
+    <div class="stimolo" style="--c:var(--p16-g-rosa)"><i>3</i>Che cosa resta di te in un lavoro fatto insieme a un'IA? E che cosa vorresti che restasse?</div>
+  </div>
+</section>
+
+<section class="slide scena domanda-s" data-id="d-ia-scelte" data-peso="2" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Di riserva · in cerchio · 30 secondi per pensarci, poi si parla</div>
+  <h2 class="domanda-grande">Se un giorno un'IA sapesse di te più di quanto sai tu, le tue scelte sarebbero ancora tue?</h2>
+  <div class="stimoli">
+    <div class="stimolo" style="--c:var(--p16-g-verde)"><i>1</i>Le app ci suggeriscono già che cosa guardare, ascoltare, comprare. Quanto scegliamo davvero noi?</div>
+    <div class="stimolo" style="--c:var(--p16-g-arancio)"><i>2</i>Un consiglio perfetto, su misura, che però non hai scelto tu: lo seguiresti?</div>
+    <div class="stimolo" style="--c:var(--p16-g-viola)"><i>3</i>Che cosa vorresti che un'IA non sapesse mai di te? Perché?</div>
+  </div>
 </section>
 
 <script>
@@ -2682,6 +2735,32 @@ window.P16_PALETTE = {
   "use strict";
   Comune.avvia({});
   const $ = id => document.getElementById(id);
+
+  // 1/12: il respiro che frena il cuore. Inspira 4 s (il cuore batte ogni 0,72 s), espira 6 s (ogni 0,98 s): schema, non misura.
+  {
+    const sl = document.querySelector('section[data-id="respiro-cuore"]');
+    if (sl) {
+      const fig = sl.querySelector(".rc-fig"), cuore = sl.querySelector(".rc-cuore"), alone = sl.querySelector(".rc-alone"), pol = [...sl.querySelectorAll(".rc-polmone")],
+        verbo = sl.querySelector(".rc-verbo"), batt = sl.querySelector(".rc-batt");
+      let va = false, t0 = 0, ultimoBattito = 0;
+      const giro = now => {
+        if (!va) return;
+        const t = ((now - t0) / 1000) % 10, dentro = t < 4, f = dentro ? t / 4 : 1 - (t - 4) / 6;
+        pol.forEach(p => p.style.transform = `scale(${0.8 + 0.35 * f})`);
+        fig.classList.toggle("espira", !dentro);
+        verbo.textContent = dentro ? "Inspira" : "Espira piano"; batt.textContent = dentro ? "il freno si allenta: il cuore accelera" : "il freno stringe: il cuore rallenta";
+        const intervallo = dentro ? 720 : 980;
+        if (now - ultimoBattito > intervallo) {
+          ultimoBattito = now;
+          cuore.animate([{ transform: "scale(1)" }, { transform: "scale(1.22)" }, { transform: "scale(1)" }], { duration: 300, easing: "ease-out" });
+          alone.animate([{ transform: "scale(.8)", opacity: .9 }, { transform: "scale(1.5)", opacity: 0 }], { duration: 600, easing: "ease-out" });
+        }
+        requestAnimationFrame(giro);
+      };
+      new MutationObserver(() => { const on = sl.classList.contains("attiva"); if (on && !va) { va = true; t0 = performance.now(); requestAnimationFrame(giro); } else if (!on) va = false; })
+        .observe(sl, { attributes: true, attributeFilter: ["class"] });
+    }
+  }
   const calmo = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const osserva = (sel, fn) => document.querySelectorAll(sel).forEach(sl => { let era = false; new MutationObserver(() => { const ora = sl.classList.contains("attiva"); if (ora && !era) fn(sl); era = ora; }).observe(sl, { attributes: true, attributeFilter: ["class"] }); });
   const riavvia = els => els.forEach(e => { e.style.animation = "none"; void e.offsetWidth; e.style.animation = ""; });
