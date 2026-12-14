@@ -1438,7 +1438,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 .controlli i{font-style:normal;font-weight:800;font-size:2em;color:var(--p16-g-giallo);min-width:1.1em;text-align:center}
 .controlli b{color:var(--p16-g-giallo)}
 .controlli>div.passo{transform:translateX(-60px)}.controlli>div.passo.visto{transform:none;transition:transform .6s cubic-bezier(.2,1.6,.4,1),opacity .3s}
-.slide[data-id="grafico-svela"]:has(.ctrl-asse.visto) .grafico .tacca.minimo{fill:var(--p16-g-giallo);opacity:1;font-weight:800;font-size:26px;animation:tacca-pulsa 1s ease-in-out infinite}
+.slide[data-id="grafico-svela"]:has(.ctrl-asse.visto) .grafico .tacca.minimo{fill:var(--p16-g-giallo);opacity:1;font-weight:800;font-size:26px;animation:tacca-pulsa 1s ease-in-out 3}
 @keyframes tacca-pulsa{50%{opacity:.35}}
 .fgi{position:relative;align-self:center;width:min(84vw,1250px);flex:1;min-height:0;max-height:56vh;margin-top:2vh;background:var(--p16-carta);color:var(--p16-inchiostro);border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.55);transform:rotate(-1deg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;padding:1.2vh 1vw 1.6vh}
 .fgi-testa{grid-column:1/-1;text-align:right;font-size:clamp(13px,1.1vw,20px);opacity:.6;padding:0 .6vw .8vh;border-bottom:2px dashed color-mix(in srgb,var(--p16-inchiostro) 30%,transparent)}
@@ -1471,11 +1471,6 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 @keyframes mdl-giu{0%{opacity:1;transform:none}100%{opacity:0;transform:translate(var(--dx),42vh) rotate(120deg)}}
 .mdl-passi{font-size:clamp(17px,1.5vw,28px)}
 /* 14/12 notte: più movimento nella forma */
-.lampi>div::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 35%,color-mix(in srgb,var(--p16-bianco) 22%,transparent) 50%,transparent 65%);background-size:250% 100%;background-position:120% 0}
-.slide.attiva .lampi>div.visto::after,.slide.attiva .lampi>div:not(.passo)::after{animation:lampo-riflesso 4s 1s ease-in-out infinite}
-@keyframes lampo-riflesso{0%,60%{background-position:120% 0}100%{background-position:-120% 0}}
-.slide.attiva .lampi>div.visto i{animation:lampo-i 1s cubic-bezier(.2,1.8,.4,1),lampo-respira 3s 1s ease-in-out infinite}
-@keyframes lampo-respira{50%{transform:scale(1.08);text-shadow:0 0 40px var(--c)}}
 .lampi.debrief{perspective:1200px}
 .lampi.debrief>div.passo{transform:rotateY(170deg) scale(.7);backface-visibility:hidden}
 .lampi.debrief>div.passo.visto{transform:none;transition:transform 1s cubic-bezier(.2,1.4,.4,1),opacity .2s}
@@ -1484,13 +1479,13 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 @keyframes riga-scrivi{to{background-size:100% 4px}}
 .ecg{position:absolute;left:0;right:0;bottom:8vh;width:100%;height:14vh;opacity:.55;pointer-events:none;z-index:0}
 .ecg polyline{fill:none;stroke:var(--p16-g-rosso);stroke-width:3;stroke-linejoin:round;stroke-dasharray:1000 1000;filter:drop-shadow(0 0 8px var(--p16-g-rosso))}
-.slide.attiva .ecg polyline{animation:ecg-corre 2.4s linear infinite}
-.slide.attiva .ecg.lento polyline{animation-duration:3.6s;stroke:var(--p16-calma);filter:drop-shadow(0 0 8px var(--p16-calma))}
-@keyframes ecg-corre{from{stroke-dashoffset:1000}to{stroke-dashoffset:-1000}}
+.slide.attiva .ecg polyline{animation:ecg-corre 3s ease-out forwards}
+.slide.attiva .ecg.lento polyline{animation-duration:4s;stroke:var(--p16-calma);filter:drop-shadow(0 0 8px var(--p16-calma))}
+@keyframes ecg-corre{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
 .slide[data-id="allarme"]::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 0 transparent;z-index:0}
-.slide[data-id="allarme"]:has(.allarme-passi li:nth-child(2).visto)::after{animation:sirena 1.4s ease-in-out infinite}
+.slide[data-id="allarme"]:has(.allarme-passi li:nth-child(2).visto)::after{animation:sirena 1.4s ease-in-out 2}
 @keyframes sirena{50%{box-shadow:inset 0 0 14vw 0 color-mix(in srgb,var(--p16-g-rosso) 45%,transparent)}}
-.slide.attiva .rischio-passi .passo.visto b.enorme{animation:enorme-pulsa 1.2s ease-in-out infinite}
+.slide.attiva .rischio-passi .passo.visto b.enorme{animation:enorme-pulsa 1.2s ease-in-out 2}
 @keyframes enorme-pulsa{50%{transform:scale(1.12);text-shadow:0 0 60px var(--c),0 0 20px var(--c)}}
 .bf-sim{display:grid;grid-template-columns:1.25fr 1fr;gap:2.5vw;align-items:center;flex:1;min-height:0}
 .bf-tela-box{position:relative}
@@ -1508,6 +1503,12 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 .bf-casi i{font-style:normal;font-weight:800;font-size:2em;color:var(--c);line-height:1}
 .bf-casi b{font-size:1.2em;color:var(--c)}
 .bf-casi>div.passo{transform:translateY(60px) rotate(2deg)}.bf-casi>div.passo.visto{transform:none;transition:transform .7s cubic-bezier(.2,1.6,.4,1),opacity .3s}
+/* 15/12: entrate una tantum */
+.dato.passo.visto{animation:dato-entra .9s cubic-bezier(.2,1.5,.4,1)}
+@keyframes dato-entra{0%{transform:translateY(24px) scale(.94);box-shadow:0 0 0 0 transparent}40%{box-shadow:0 0 50px 6px color-mix(in srgb,var(--p16-g-giallo) 55%,transparent)}100%{transform:none;box-shadow:0 0 0 0 transparent}}
+.rip-passi li.passo.visto{animation:passo-luce 1.4s ease-out}
+@keyframes passo-luce{0%{background:color-mix(in srgb,var(--p16-g-giallo) 28%,transparent)}100%{background:transparent}}
+.bf-leg{font-size:clamp(13px,1.05vw,20px);opacity:.75;margin-top:.6vh;text-align:center}
 /* 14/12: schermi bassi (1280x720, 1366x768) */
 .aereo-box{height:100%}.aereo{max-height:100%}
 .slide>.occhiello{max-width:calc(100% - 300px)}
@@ -1525,6 +1526,11 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 [data-id="ancora-svela"] .riquadri>div{font-size:clamp(14px,1.28vw,20px);line-height:1.28}
 [data-id="aerei"] h2{font-size:clamp(24px,2.5vw,42px)}
 [data-id="inganni-conto"] .contatore-inganni.grande{zoom:.72}
+[data-id="debriefing"] .lampi{margin:1.2vh 0 1vh;gap:1vw}
+[data-id="debriefing"] .lampi>div{padding:1.1vh 1vw;gap:.4vh}
+[data-id="debriefing"] .lampi i{font-size:clamp(24px,2.4vw,40px)}
+[data-id="debriefing"] .lampi b{font-size:clamp(17px,1.5vw,26px)}
+[data-id="debriefing"] .lampi span{font-size:clamp(13px,1.15vw,20px)}
 [data-id="inganni-conto"] .dato{padding:1vh 1.6vw}
 }
 </style>
@@ -1566,13 +1572,13 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
     <div class="passo" style="--c:var(--p16-g-arancio)"><b>8 secondi</b><span>«meno di un pesce rosso»</span><em>SENZA FONTE</em></div>
     <div class="passo" style="--c:var(--p16-g-viola)"><b>10%</b><span>«usiamo il 10% del cervello»</span><em>FALSO</em></div>
   </div>
-  <div class="dato passo">Un numero sembra sempre una prova. <b>Oggi vediamo come anche un numero vero può portarci a una conclusione sbagliata.</b></div>
+  <div class="dato passo">Un numero sembra sempre una prova. <b>Oggi vediamo come anche un numero vero può portare a una conclusione sbagliata.</b></div>
 </section>
 
 <section class="slide scena centro" data-id="oggi" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Incontro 7</div>
   <h1 class="titolo-cifre" data-testo="INGANNATI|DAI NUMERI"></h1>
-  <p class="sottotitolo-v">Oggi vi ingannerò. Più di una volta. <b>Contate quante.</b></p>
+  <p class="sottotitolo-v">In alcune slide di oggi c'è un inganno. <b>Provate a contare quanti ne trovate.</b></p>
   <div class="contatore-inganni grande" aria-hidden="true"><span>inganni svelati</span><b class="n-inganni">0</b></div>
 </section>
 
@@ -1580,9 +1586,9 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <div class="occhiello">Il patto di oggi</div>
   <h2 class="senza-linea">Tre regole del gioco</h2>
   <div class="lampi" style="--col:3">
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>★</i><b>Quiz a squadre</b><span>Sei domande sui numeri, 1 minuto ciascuna. Ogni risposta giusta vale un punto.</span></div>
-    <div class="passo" style="--c:var(--p16-g-rosso)"><i>?!</i><b>Qualche inganno</b><span>Come negli esperimenti di psicologia: alla fine spiego tutto.</span></div>
-    <div class="passo" style="--c:var(--p16-g-verde)"><i>♥</i><b>Un esperimento</b><span>Misuriamo il nostro battito e confrontiamo i numeri.</span></div>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i>1</i><b>Un quiz a squadre</b><span>Sei domande sui numeri. Ogni gruppo ha 1 minuto per domanda; ogni risposta giusta vale un punto.</span></div>
+    <div class="passo" style="--c:var(--p16-g-rosso)"><i>2</i><b>Alcuni inganni</b><span>Come in certi esperimenti di psicologia, alcune slide contengono un inganno. Alla fine li spiego tutti.</span></div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><i>3</i><b>Un esperimento sul battito</b><span>Contiamo il battito prima e dopo due minuti di respiro, e confrontiamo due gruppi.</span></div>
   </div>
   <div class="torta-box passo"><svg class="torta" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="t-fondo"/><path d="M60 60 L60 10 A50 50 0 0 1 107.6 75.5 Z" class="t1"/><path d="M60 60 L107.6 75.5 A50 50 0 0 1 32 101.3 Z" class="t2"/><path d="M60 60 L32 101.3 A50 50 0 0 1 60 10 Z" class="t3"/></svg><div><b>Sondaggio lampo nelle classi terze: vi piacciono i quiz?</b><span><i class="c1"></i>Sì, molto: 64%</span><span><i class="c2"></i>Abbastanza: 51%</span><span><i class="c3"></i>No: 15%</span></div></div>
 </section>
@@ -1628,7 +1634,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="ancora-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="1">
   <div class="occhiello">Inganno n. 1 · l'ancora · → passo per passo</div>
-  <h2 class="senza-linea">Le due cifre non c'entravano niente. Ma hanno fatto da punto di partenza</h2>
+  <h2 class="senza-linea">Le due cifre non c'entravano con il Colosseo, ma hanno fatto da punto di partenza</h2>
   <div class="ancora-linea">
     <div class="al-scala"><span style="left:0%">0</span><span style="left:25%">25.000</span><span style="left:50%">50.000</span><span style="left:75%">75.000</span><span style="left:100%">100.000</span></div>
     <div class="al-vero passo"><b>il Colosseo: tra 50.000 e 80.000 spettatori</b></div>
@@ -1645,7 +1651,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="ancora-vita" data-peso="2" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">L'ancora è dappertutto · → una alla volta</div>
-  <h2 class="senza-linea">Dove ci gettano l'ancora, ogni giorno</h2>
+  <h2 class="senza-linea">L'ancora nella vita di tutti i giorni</h2>
   <div class="ancore-vita">
     <div class="passo" style="--c:var(--p16-g-rosso)"><i>⚓</i><b><s>199 €</s> 99 €</b><span>Accanto al prezzo barrato da 199 €, 99 € sembra un affare.</span></div>
     <div class="passo" style="--c:var(--p16-g-arancio)"><i>⚓</i><b>Il piatto da 80 €</b><span>Nel menù, fa sembrare economico il piatto da 25 €.</span></div>
@@ -1687,7 +1693,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="quiz" data-peso="3" data-rumore="discussione" data-fase="gruppo"
   data-ruoli="F:Fa dire a tutti una lettera, prima di decidere.|C:Guarda il minuto e avvisa a metà.|V:Chiede: «Perché ne siete così sicuri?»|S:Sul foglio grande, parte 1: il numero della domanda e la lettera.">
-  <div class="occhiello">Il quiz dei numeri impossibili · nel gruppo · 1 minuto a domanda · → avanti</div>
+  <div class="occhiello">Il quiz sui numeri · nel gruppo · 1 minuto a domanda · → avanti</div>
   <div class="quiz" id="quiz">
     <div class="q-cont"><span class="q-n"></span><div class="q-t"></div><div class="q-o"></div></div>
     <div class="q-tempo"><i></i></div>
@@ -1725,7 +1731,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="compleanni-2" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata>
   <div class="occhiello">La domanda 3, spiegata (2) · → passo per passo</div>
-  <h2 class="senza-linea">253 occasioni piccole fanno una probabilità grande</h2>
+  <h2 class="senza-linea">Ogni coppia ha poche probabilità, ma le coppie sono 253</h2>
   <div class="calcoli">
     <div class="passo" style="--c:var(--p16-g-azzurro)"><i>1</i><span>Una coppia <b>non</b> coincide:</span><b class="formula">364 su 365 = 0,997</b></div>
     <div class="passo" style="--c:var(--p16-g-verde)"><i>2</i><span><b>Nessuna</b> delle 253 coincide:</span><b class="formula">0,997 × 0,997 × ... (253 volte) ≈ 0,50</b></div>
@@ -1745,7 +1751,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="milione" data-peso="2" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Perché sbagliamo i numeri grandi · → passo per passo</div>
-  <h2 class="senza-linea">Milione o miliardo? Per la testa sono tutti e due «tantissimo»</h2>
+  <h2 class="senza-linea">Milione e miliardo ci sembrano simili, ma uno è mille volte l'altro</h2>
   <div class="due-tempi">
     <div class="passo" style="--c:var(--p16-g-azzurro)"><small>1 milione di secondi</small><b data-fino="11.6" data-suff=" giorni">0</b><span>meno di due settimane fa</span></div>
     <div class="passo" style="--c:var(--p16-g-rosso)"><small>1 miliardo di secondi</small><b data-fino="31.7" data-suff=" anni">0</b><span>era l'inizio del 1995</span></div>
@@ -1823,7 +1829,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="corpo-mente" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Prima dell'esperimento · perché cuore e pensieri sono legati · → passo per passo</div>
-  <h2 class="senza-linea">Cuore e pensieri: una strada a doppio senso</h2>
+  <h2 class="senza-linea">I pensieri cambiano il battito, e il battito cambia i pensieri</h2>
   <div class="giro-box">
     <svg class="giro" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="140" class="g-pista"/><circle cx="200" cy="200" r="140" class="g-scia"/></svg>
     <div class="g-nodo passo" style="--x:50%;--y:2%;--c:var(--p16-g-giallo)"><b>1. Un pensiero</b>«Domani la verifica. Non so niente.»</div>
@@ -1856,7 +1862,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="pensieri" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Dentro il giro · perché quei pensieri non ci servono · → passo per passo</div>
-  <h2 class="senza-linea">I pensieri del giro non risolvono niente, e occupano spazio</h2>
+  <h2 class="senza-linea">I pensieri del giro non risolvono il problema e occupano spazio</h2>
   <div class="lampi" style="--col:3">
     <div class="passo" style="--c:var(--p16-g-viola)"><i>0</i><b>Non aiutano</b><span>Ripetono il pericolo, ma non danno nessuna risposta in più.</span></div>
     <div class="passo" style="--c:var(--p16-g-rosso)"><i>4</i><b>Occupano posto</b><span>Si siedono sul tavolo della memoria di lavoro: per la verifica resta meno spazio.</span></div>
@@ -1868,7 +1874,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="controllo" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Avere il controllo · su che cosa, esattamente · → passo per passo</div>
-  <h2 class="senza-linea">Due cose non si comandano. Due si allenano</h2>
+  <h2 class="senza-linea">Due cose non le decidiamo noi, altre due si possono allenare</h2>
   <div class="ctrl-due">
     <div class="ctrl-col no">
       <div class="passo"><b>I pensieri arrivano da soli</b>Più cerchiamo di cacciarli, più tornano.</div>
@@ -1912,7 +1918,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="battito-come" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">L'esperimento · come si fa · → passo per passo</div>
-  <h2 class="senza-linea">Strappate le due righe, trovate il battito, due gruppi a caso</h2>
+  <h2 class="senza-linea">Come facciamo l'esperimento</h2>
   <div class="riquadri" style="--col:4">
     <div class="passo" style="--c:var(--p16-g-rosa)"><b>1. Le due righe</b>Strappate la zona 3: lì scrivete i battiti, e la tenete voi.<span class="strappo" aria-hidden="true"></span></div>
     <div class="passo" style="--c:var(--p16-g-rosso)"><b>2. Il polso</b>Due dita (non il pollice) sul polso, dal lato del pollice. Oppure sul collo, piano.</div>
@@ -2005,7 +2011,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="causa" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
   <div class="occhiello">Legame o causa? · → passo per passo</div>
-  <h2 class="senza-linea">Andare insieme non vuol dire causarsi</h2>
+  <h2 class="senza-linea">Se due cose vanno insieme, non è detto che una causi l'altra</h2>
   <div class="dato passo"><b>Legame</b>: due cose salgono e scendono insieme. <b>Causa</b>: se cambio la prima, cambia anche la seconda.</div>
   <div class="quattro-d">
     <div class="passo" style="--c:var(--p16-g-verde)"><i>A → B</i><b>A causa B</b><span>Più ore di sole, più abbronzatura.</span></div>
@@ -2066,7 +2072,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="risposta" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="5">
   <div class="occhiello">Inganno n. 5 · il test positivo · → un passo alla volta</div>
-  <h2 class="senza-linea">Contiamo le persone, non le percentuali</h2>
+  <h2 class="senza-linea">Per capire, contiamo le persone invece delle percentuali</h2>
   <div class="omini-box"><canvas class="omini" width="1000" height="420"></canvas>
     <ol class="rip-passi omini-passi">
       <li class="passo"><b>1.</b> Immaginate 1.000 persone che fanno il test.</li>
@@ -2091,7 +2097,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
     <div class="passo" style="--c:var(--p16-g-viola)" data-inganno-passo="8"><i>8</i><b>Lo sconto sullo sconto</b><span>100 € meno il 20% fa 80 €. Il 30% si toglie da 80, non da 100: si arriva a 56 €, non a 50. Lo sconto vero è del 44%.</span></div>
     <div class="passo" style="--c:var(--p16-g-arancio)" data-inganno-passo="9"><i>9</i><b>Le strade vicino a casa</b><span>Era nella prima slide. Se 90 giri in bici su 100 sono vicino a casa, anche con strade ugualmente pericolose 90 incidenti su 100 succedono lì. Bisogna dividere per i chilometri fatti.</span></div>
   </div>
-  <div class="dato passo">Gli inganni più difficili da scoprire sono quelli che <b>non sembrano inganni</b>.</div>
+  <div class="dato passo">Alcuni inganni si notano solo rifacendo i conti. Per questo, nella ricerca, <b>alla fine si spiega tutto</b>.</div>
 </section>
 
 <section class="slide scena centro" data-id="inganni-conto" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
@@ -2102,12 +2108,12 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
     <span>1 · l'ancora</span><span>2 · il grafico dell'acqua</span><span>3 · il cioccolato</span><span>4 · la paghetta media</span><span>5 · il test positivo</span><span>6 · la torta al 130%</span><span>7 · il minuto di 40 secondi</span><span>8 · lo sconto sullo sconto</span><span>9 · le strade vicino a casa</span><span class="ottavo">10 · il titolo qui sopra</span>
   </div>
   <div class="dato passo" data-inganno-passo="10">Contate le etichette: sono <b>10</b>, non 9. Abbiamo creduto al numero scritto nel titolo invece di contare.</div>
-  <p class="grande passo">Di solito i numeri non mentono: <b>siamo noi a leggerli troppo in fretta.</b></p>
+  <p class="grande passo">Quasi tutti i numeri di oggi erano veri. <b>L'errore era nel leggerli troppo in fretta.</b></p>
 </section>
 
 <section class="slide" data-id="rituale" data-peso="2" data-rumore="silenzio" data-fase="solo" data-timer="60" data-timer-auto>
   <div class="occhiello">Da soli · 1 minuto · zona 5, dietro</div>
-  <h2>Per finire, due righe solo tue</h2>
+  <h2>Per finire, due righe personali</h2>
   <p class="grande">Un numero che incontrate spesso (uno sconto, i like, il calcio). Scrivete <b>quale</b>, e <b>la domanda più importante</b> da fargli.</p>
   <div class="quattro-chip"><span style="--c:var(--p16-g-giallo)">Su quanti?</span><span style="--c:var(--p16-g-azzurro)">Da dove parte l'asse? Che periodo?</span><span style="--c:var(--p16-g-rosso)">Chi manca?</span><span style="--c:var(--p16-g-verde)">Causa o solo legame?</span></div>
   <div class="mf" data-z="5"></div>
@@ -2194,13 +2200,13 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 
 <section class="slide scena" data-id="t-benford-4" data-peso="1" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Fuori programma 3 · la cifra che inizia i numeri (4): la prova · → passo per passo</div>
-  <h2 class="senza-linea">Facciamo crescere 1.000 paesi e contiamo le prime cifre</h2>
+  <h2 class="senza-linea">Proviamo con 1.000 paesi</h2>
   <div class="bf-sim">
-    <div class="bf-tela-box"><canvas class="bf-tela" width="1000" height="440"></canvas><div class="bf-anno">anno <b>0</b></div></div>
+    <div class="bf-tela-box"><canvas class="bf-tela" width="1000" height="440"></canvas><div class="bf-anno">anno <b>0</b></div><p class="bf-leg">Ogni barra: quanti paesi su 100 hanno quella prima cifra.</p></div>
     <ol class="rip-passi bf-passi">
-      <li class="passo bf-p1"><b>All'inizio</b> 1.000 paesi hanno un numero qualsiasi di abitanti tra 1.000 e 9.999: ogni prima cifra ha circa 11 possibilità su 100.</li>
-      <li class="passo bf-p2"><b>Ogni anno</b> ogni paese cresce di una percentuale sua, tra il 3% e il 15%. Guardate le barre mentre passano gli anni.</li>
-      <li class="passo bf-p3"><b>Dopo 60 anni</b> le barre gialle sono arrivate sui segni bianchi, la curva di Benford. Le barre grigie sono 1.000 numeri scelti a caso: restano piatte.</li>
+      <li class="passo bf-p1"><b>Partenza.</b> Ogni paese ha un numero di abitanti a caso, tra 1.000 e 9.999. Le barre sono tutte alte uguali: circa 11 paesi su 100 per ogni cifra.</li>
+      <li class="passo bf-p2"><b>Ogni anno gli abitanti crescono un po'.</b> Guardate la barra dell'1: si alza.</li>
+      <li class="passo bf-p3"><b>Dopo 60 anni</b> circa 30 paesi su 100 cominciano con 1, e solo 5 su 100 con 9. Le linee bianche sono la previsione di Benford.</li>
     </ol>
   </div>
 </section>
@@ -2213,7 +2219,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
     <div class="passo no"><b>Non vale</b><span>altezze delle persone · voti da 1 a 10 · numeri di telefono · prezzi come 9,99 €</span><small>Numeri chiusi in un intervallo stretto, o decisi da qualcuno.</small></div>
   </div>
   <div class="bf-casi">
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>1993</i><b>Arizona: 23 assegni falsi</b><span>Un funzionario dello Stato firmò 23 assegni a fornitori inventati, quasi 2 milioni di dollari, tutti sotto i 100.000. Quasi tutti cominciavano per 7, 8 o 9: lontanissimi dalla curva.</span></div>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i>1993</i><b>Arizona: 23 assegni falsi</b><span>Un funzionario dello Stato firmò 23 assegni a fornitori inventati, quasi 2 milioni di dollari, tutti sotto i 100.000. Quasi tutti cominciavano per 7, 8 o 9, molto lontano dalla curva.</span></div>
     <div class="passo" style="--c:var(--p16-g-azzurro)"><i>2011</i><b>I conti dei Paesi europei</b><span>Alcuni economisti confrontarono con Benford i dati economici dei Paesi dell'Unione europea: quelli della Grecia erano i più lontani dalla curva. Negli stessi anni si scoprì che quei conti non erano stati comunicati correttamente.</span></div>
   </div>
   <p class="fonte">M. Nigrini (1999), «I've got your number», Journal of Accountancy; B. Rauch e colleghi (2011), German Economic Review.</p>
@@ -4270,8 +4276,8 @@ ${proposta ? `<div class="p16g-riga"><span class="nota" style="margin:0">Ritarda
       const tela = sl.querySelector(".bf-tela"), g = tela.getContext("2d"), annoB = sl.querySelector(".bf-anno b");
       const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
       const BEN = [1,2,3,4,5,6,7,8,9].map(d => Math.log10(1 + 1 / d));
-      const N = 1000; let v = [], cr = [], caso = null, anno = 0, giro = null;
-      const nuovo = () => { v = []; cr = []; for (let k = 0; k < N; k++) { v.push(1000 + Math.random() * 8999); cr.push(0.03 + Math.random() * 0.12); } anno = 0; caso = null; };
+      const N = 1000; let v = [], cr = [], ben = false, anno = 0, giro = null;
+      const nuovo = () => { v = []; cr = []; for (let k = 0; k < N; k++) { v.push(1000 + Math.random() * 8999); cr.push(0.03 + Math.random() * 0.12); } anno = 0; ben = false; };
       const conta = a => { const c = Array(9).fill(0); a.forEach(x => { const d = +String(Math.floor(x))[0]; c[d - 1]++; }); return c.map(n => n / a.length); };
       const disegna = () => {
         const W = tela.width, H = tela.height, base = H - 50, alto = (H - 90) / 0.36, bw = W / 9;
@@ -4279,11 +4285,10 @@ ${proposta ? `<div class="p16g-riga"><span class="nota" style="margin:0">Ritarda
         const f = conta(v);
         for (let d = 0; d < 9; d++) {
           const x = d * bw;
-          if (caso) { g.fillStyle = css("--p16-grigio"); const h = caso[d] * alto; g.fillRect(x + bw * 0.56, base - h, bw * 0.3, h); }
-          g.fillStyle = css("--p16-g-giallo"); const h = f[d] * alto; g.fillRect(x + bw * (caso ? 0.14 : 0.2), base - h, bw * (caso ? 0.38 : 0.6), h);
-          g.fillStyle = css("--p16-carta"); g.fillRect(x + bw * 0.1, base - BEN[d] * alto - 3, bw * 0.8, 6);
+          g.fillStyle = css("--p16-g-giallo"); const h = f[d] * alto; g.fillRect(x + bw * 0.2, base - h, bw * 0.6, h);
+          if (ben) { g.fillStyle = css("--p16-carta"); g.fillRect(x + bw * 0.1, base - BEN[d] * alto - 3, bw * 0.8, 6); }
           g.fillText(d + 1, x + bw / 2, H - 14);
-          g.fillStyle = css("--p16-g-giallo"); g.fillText(Math.round(f[d] * 100) + "%", x + bw / 2, base - h - 14);
+          g.fillStyle = css("--p16-g-giallo"); g.fillText(Math.round(f[d] * 100) + "%", x + bw / 2, base - Math.max(h, ben ? BEN[d] * alto + 6 : 0) - 14);
         }
         annoB.textContent = anno;
       };
@@ -4291,10 +4296,18 @@ ${proposta ? `<div class="p16g-riga"><span class="nota" style="margin:0">Ritarda
       const guarda = (cl, fn) => { const p = sl.querySelector(cl); if (p) new MutationObserver(() => { if (p.classList.contains("visto")) fn(); }).observe(p, { attributes: true, attributeFilter: ["class"] }); };
       new MutationObserver(() => { if (sl.classList.contains("attiva")) { cancelAnimationFrame(giro); nuovo(); disegna(); } }).observe(sl, { attributes: true, attributeFilter: ["class"] });
       guarda(".bf-p2", cresci);
-      guarda(".bf-p3", () => { if (anno < 60) { cancelAnimationFrame(giro); while (anno < 60) { anno++; for (let k = 0; k < N; k++) v[k] *= 1 + cr[k]; } } const r = []; for (let k = 0; k < N; k++) r.push(1000 + Math.random() * 8999); caso = conta(r); disegna(); const [x, y] = centro(tela); botto(60, x, y); });
+      guarda(".bf-p3", () => { if (anno < 60) { cancelAnimationFrame(giro); while (anno < 60) { anno++; for (let k = 0; k < N; k++) v[k] *= 1 + cr[k]; } } ben = true; disegna(); const [x, y] = centro(tela); botto(60, x, y); });
       nuovo(); disegna();
     }
   }
+  // ---------- 15/12: gli effetti decorativi continui si fermano dopo 2-3 giri (resta solo lo sfondo lento, la bolla e il timer)
+  {
+    const CONTINUI = new Set(["deriva", "puntini", "aurora", "arco", "brilla", "respiro", "ultimi"]);
+    const ferma = () => document.getAnimations().forEach(a => { if (!a.animationName || CONTINUI.has(a.animationName)) return; const t = a.effect && a.effect.getTiming(); if (t && t.iterations === Infinity) a.effect.updateTiming({ iterations: (+t.duration || 1000) < 1500 ? 3 : 2 }); });
+    setInterval(ferma, 300);
+  }
+  // ---------- 15/12: le percentuali della pillola contano da 0
+  document.querySelectorAll(".rischio-due .perc").forEach(e => { const p = e.closest(".passo"), fin = parseFloat(e.textContent.replace(/[^0-9,]/g, "").replace(",", ".")); new MutationObserver(() => { if (!p.classList.contains("visto")) return; const t0 = performance.now(); const f = now => { const k = Math.min(1, (now - t0) / 1400); e.textContent = "= " + (fin * (1 - Math.pow(1 - k, 3))).toFixed(3).replace(".", ",") + "%"; if (k < 1) requestAnimationFrame(f); else { const [x, y] = centro(e); botto(30, x, y); } }; requestAnimationFrame(f); }).observe(p, { attributes: true, attributeFilter: ["class"] }); });
   // ---------- 14/12: le carte lampo esplodono quando compaiono
   document.querySelectorAll(".lampi>.passo").forEach(p => new MutationObserver(() => { if (p.classList.contains("visto")) { if (!p.dataset.b) { p.dataset.b = 1; const [x, y] = centro(p); botto(35, x, y); } } else delete p.dataset.b; }).observe(p, { attributes: true, attributeFilter: ["class"] }));
   // ---------- v4: l'ottavo inganno si accende; la regressione verso la media; aurore colorate
