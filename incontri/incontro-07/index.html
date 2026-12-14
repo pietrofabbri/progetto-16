@@ -1151,8 +1151,6 @@ body.con-inganni section.domanda-s.attiva ~ .contatore-inganni.fisso{display:non
 @keyframes arco{to{background-position:200% 0}}
 .cifre-fondo{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .cifre-fondo b{position:absolute;font-weight:700;opacity:.09;color:var(--c);font-variant-numeric:tabular-nums}
-.slide.scena.attiva>h2:not(.lente-domanda):not(.domanda-grande){background-image:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro),var(--p16-g-verde),var(--p16-g-giallo));background-size:300% .14em;animation:p16-titolo .7s .1s cubic-bezier(.2,1.2,.4,1) both,bagliore-t 3.5s 1s ease-in-out infinite,sottolinea 5s linear infinite}
-@keyframes sottolinea{to{background-position:300% 100%}}
 .occhiello{background:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro));-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:700}
 .riquadri>div.passo.visto,.quattro-d>div.passo.visto,.numeri-falsi>div.passo.visto,.due-tempi>div.passo.visto{animation:neon 2.8s 1s ease-in-out infinite}
 @keyframes neon{50%{box-shadow:0 0 28px 2px color-mix(in srgb,var(--c,var(--p16-g-giallo)) 55%,transparent)}}
@@ -1417,6 +1415,21 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 .benford-due>div.passo{transform:scale(.5)}.benford-due>div.passo.visto{transform:none;transition:transform .6s cubic-bezier(.2,1.6,.4,1),opacity .3s}
 .mf-dove{position:absolute;left:0;right:0;top:-3.4vh;text-align:center;font-weight:700;font-size:clamp(11px,.95vw,18px);color:var(--p16-g-giallo);background:var(--p16-notte);border-radius:99px;padding:.15em .6em;width:fit-content;margin:0 auto;animation:mf-dove 1.6s ease-in-out infinite;box-shadow:0 0 14px color-mix(in srgb,var(--p16-g-giallo) 50%,transparent)}
 @keyframes mf-dove{50%{transform:scale(1.08)}}
+/* 14/12: schermi bassi (1280x720, 1366x768) */
+.aereo-box{height:100%}.aereo{max-height:100%}
+.slide>.occhiello{max-width:calc(100% - 300px)}
+.slide[data-timer]>.occhiello{max-width:calc(100% - 420px)}
+[data-id="inganni-conto"] .dato{flex-shrink:0}
+[data-id="inganni-conto"] h2{font-size:clamp(24px,2.5vw,min(42px,5vh)))}
+[data-id="inganni-conto"] .lista-inganni{margin:1.5vh 0}
+[data-id="inganni-conto"] p.grande{font-size:clamp(22px,2.4vw,min(40px,4.6vh)));margin-top:1vh}
+.lista-inganni span.ottavo.acceso{margin-left:1.2vw}
+@media (max-height:820px){
+[data-id="ancora-svela"] .ancora-linea,[data-id="ancora-svela"] .al-vero{height:26vh}
+[data-id="ancora-svela"] .ancora-linea{margin-bottom:1.5vh}
+[data-id="ancora-svela"] .riquadri>div{font-size:clamp(14px,1.28vw,20px);line-height:1.28}
+[data-id="aerei"] h2{font-size:clamp(24px,2.5vw,42px)}
+}
 </style>
 
 
@@ -1515,6 +1528,23 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <div class="voto" data-id-voto="ancora" data-tipo="uno" data-col="ho scritto più di 50.000" data-voci="Le mie due cifre erano da 00 a 49|Le mie due cifre erano da 50 a 99" data-domanda="Chi ha scritto più di 50.000 persone? Al «Via!», mani in alto."></div>
 </section>
 
+<section class="slide scena" data-id="ancora-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="1">
+  <div class="occhiello">Inganno n. 1 · l'ancora · → passo per passo</div>
+  <h2 class="senza-linea">Le due cifre non c'entravano niente. Ma hanno fatto da punto di partenza</h2>
+  <div class="ancora-linea">
+    <div class="al-scala"><span style="left:0%">0</span><span style="left:25%">25.000</span><span style="left:50%">50.000</span><span style="left:75%">75.000</span><span style="left:100%">100.000</span></div>
+    <div class="al-vero passo"><b>il Colosseo: tra 50.000 e 80.000 spettatori</b></div>
+    <div class="al-riga al-bassa passo"><i class="al-ancora" style="left:7%">⚓ 07 → 7.000</i><i class="al-freccia"></i><em class="al-stima">la stima tende a restare più in basso</em></div>
+    <div class="al-riga al-alta passo"><i class="al-ancora" style="left:83%">⚓ 83 → 83.000</i><i class="al-freccia"></i><em class="al-stima">la stima tende a restare più in alto</em></div>
+  </div>
+  <div class="riquadri" style="--col:3">
+    <div class="passo" style="--c:var(--p16-g-giallo)"><b>1. Il primo numero</b>Avete letto «7.000» o «83.000». Anche se era un numero a caso, la mente lo prende come punto di partenza: l'ancora.</div>
+    <div class="passo" style="--c:var(--p16-g-rosso)"><b>2. Ci si allontana poco</b>Da lì si corregge, ma ci si ferma presto. Qualcuno ci avrà anche preso: in media, però, chi partiva basso stima più basso e chi partiva alto più alto. Guardate le nostre mani.</div>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><b>3. Senza accorgersene</b>Nessuno pensa di essersi fatto guidare da due cifre a caso. È proprio questo che rende l'ancora così forte.</div>
+  </div>
+  <p class="fonte">Schema, non i nostri dati. A. Tversky e D. Kahneman (1974), Science; D. Ariely, G. Loewenstein e D. Prelec (2003), Quarterly Journal of Economics.</p>
+</section>
+
 <section class="slide scena" data-id="ancora-vita" data-peso="2" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">L'ancora è dappertutto · → una alla volta</div>
   <h2 class="senza-linea">Dove ci gettano l'ancora, ogni giorno</h2>
@@ -1558,6 +1588,39 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   </div>
 </section>
 
+<section class="slide scena" data-id="quiz-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata
+  data-giuste="2|2|2|1|1|1" data-perche="Circa 3.000 miliardi di alberi; nella Via Lattea tra 100 e 400 miliardi di stelle.|Ogni piega raddoppia: 0,1 mm × 2 alla 42 fa circa 440.000 km. La Luna è a 384.000 km.|Non conta il nostro compleanno: conta qualsiasi coppia. La slide dopo lo spiega.|Se la pallina costasse 10 centesimi, la racchetta costerebbe 1,10 € e in tutto 1,20 €. Pallina 0,05 + racchetta 1,05 = 1,10.|Con 20 km di strada: andata 2 ore, ritorno 1 ora. 40 km in 3 ore: 13,3 km/h. Vale per qualsiasi lunghezza.|Il giro cresce di 1 metro; il raggio cresce di 1 metro diviso 2 × 3,14: circa 16 cm. Vale per l'equatore e per un pallone.">
+  <div class="occhiello">Le risposte · → una alla volta</div>
+  <div class="risposte-quiz" id="risposte-quiz"></div>
+  <p class="fonte">Alberi: T. W. Crowther e colleghi (2015), Nature. Le altre si possono calcolare.</p>
+</section>
+
+<section class="slide scena" data-id="compleanni" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">La domanda 3, spiegata (1) · → passo per passo</div>
+  <h2 class="senza-linea">Il mio compleanno o due compleanni qualsiasi?</h2>
+  <div class="comp-due">
+    <svg class="coppie" viewBox="0 0 300 300" aria-hidden="true"></svg>
+    <ol class="rip-passi comp-passi">
+      <li class="passo"><b>Il mio giorno.</b> Che un compagno sia nato il mio giorno: 1 possibilità su 365.</li>
+      <li class="passo"><b>Con 22 compagni</b>: più o meno 22 su 365. <span class="conto">22 ÷ 365 ≈ 6 su 100</span> Poco. Per questo l'intuito dice «difficile».</li>
+      <li class="passo"><b>Ma la domanda era un'altra</b>: due persone <i>qualsiasi</i>. Allora contano tutte le coppie.</li>
+      <li class="passo"><b>Contiamo le coppie.</b> La persona 1 fa coppia con 22, la 2 con altre 21, la 3 con 20... <span class="conto">22 + 21 + 20 + ... + 1 = <b class="n-coppie">253</b></span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide scena" data-id="compleanni-2" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">La domanda 3, spiegata (2) · → passo per passo</div>
+  <h2 class="senza-linea">253 occasioni piccole fanno una probabilità grande</h2>
+  <div class="calcoli">
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>1</i><span>Per ogni coppia, la probabilità di <b>non</b> avere lo stesso compleanno è</span><b class="formula">364 su 365 = 0,997</b></div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><i>2</i><span>Che <b>nessuna</b> delle 253 coppie coincida: 0,997 moltiplicato per sé stesso 253 volte</span><b class="formula">0,997 × 0,997 × ... (253 volte) ≈ 0,50</b></div>
+    <div class="passo" style="--c:var(--p16-g-rosso)"><i>3</i><span>Allora che <b>almeno una</b> coppia coincida</span><b class="formula">1 - 0,50 = 0,50 → 50 su 100</b></div>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i>4</i><span>Con 30 persone le coppie diventano 435</span><b class="formula">circa 70 su 100</b></div>
+  </div>
+  <div class="dato passo">L'intuito conta le occasioni di <b>una</b> persona (22). La matematica le conta <b>tutte</b> (253).</div>
+</section>
+
 <section class="slide" data-id="quiz-punti" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Il tabellone · un clic per ogni risposta giusta · → la classifica</div>
   <div class="gara-due">
@@ -1588,6 +1651,17 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <div class="occhiello">La stessa notizia, un altro giornale</div>
   <h2 class="senza-linea">Merendine: 5 centesimi in più</h2>
   <div class="grafico-box"><svg class="grafico" data-min="0" data-max="120" data-fmt="euro" data-val="100|105" data-lab="settembre|ottobre" viewBox="0 0 420 260" aria-hidden="true"></svg></div>
+</section>
+
+<section class="slide scena" data-id="grafico-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="2">
+  <div class="occhiello">Inganno n. 2 · due trucchi dei grafici · → passo per passo</div>
+  <h2 class="senza-linea">Gli stessi numeri possono gridare o sussurrare</h2>
+  <div class="trucchi-due">
+    <div class="passo"><b>1. L'asse tagliato</b><div class="due-grafici"><svg class="grafico mini" data-min="99" data-max="106" data-fmt="euro" data-val="100|105" data-lab="set|ott" viewBox="0 0 420 260" aria-hidden="true"></svg><svg class="grafico mini" data-min="0" data-max="120" data-fmt="euro" data-val="100|105" data-lab="set|ott" viewBox="0 0 420 260" aria-hidden="true"></svg></div><span>Se l'asse parte da 0,99 €, cinque centesimi sembrano un'esplosione.</span></div>
+    <div class="passo"><b>2. La finestra scelta</b><svg class="linea-anno" viewBox="0 0 420 200" aria-hidden="true"></svg><span>Mostrare solo gli ultimi tre mesi fa vedere una salita; tutto l'anno fa vedere un su e giù.</span></div>
+  </div>
+  <div class="dato passo">Davanti a un grafico, due controlli. <b>Il numero più basso dell'asse verticale: è lo zero?</b> <b>Le date in basso: tutto il periodo, o solo un pezzo scelto?</b></div>
+  <p class="fonte">A. V. Pandey e colleghi (2015), «How deceptive are deceptive visualizations?».</p>
 </section>
 
 <section class="slide scena" data-id="rischio-1" data-peso="2" data-rumore="spento" data-fase="tutti">
@@ -1756,7 +1830,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <h2>Obiettivo: far tornare a casa più aerei e più piloti. La corazza protegge, ma pesa: potete rinforzare solo due zone. Quali?</h2>
   <p class="consegna">I punti rossi sono i fori dei proiettili trovati sugli aerei <b>tornati</b> alla base.</p>
   <div class="aereo-due">
-    <div class="aereo-box"><svg class="aereo" viewBox="0 0 400 220" aria-hidden="true">
+    <div class="aereo-box"><svg class="aereo" viewBox="0 -14 400 238" aria-hidden="true">
       <path class="ali" d="M40 110 L360 110 L330 125 L70 125 Z"/>
       <path class="fusoliera" d="M190 20 Q200 5 210 20 L214 200 L186 200 Z"/>
       <path class="coda" d="M160 190 L240 190 L230 205 L170 205 Z"/>
@@ -1768,6 +1842,19 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   </div>
 </section>
 
+<section class="slide scena" data-id="aerei-svela" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">Lo svelamento · il ragionamento in quattro passi · → passo per passo</div>
+  <h2 class="senza-linea">La corazza va dove i fori non si vedono: B e C</h2>
+  <div class="aerei-storia">
+    <div class="passo"><i>1</i><b>Chi vediamo</b>Contiamo i fori solo sugli aerei che sono tornati.</div>
+    <div class="passo"><i>2</i><b>Ali piene di fori</b>Vuol dire che un aereo colpito alle ali torna lo stesso. Lì la corazza serve poco.</div>
+    <div class="passo"><i>3</i><b>Motori senza fori</b>Non perché nessuno li colpisca: chi è stato colpito lì non è tornato. Non è nel conto.</div>
+    <div class="passo"><i>4</i><b>Allora</b>La corazza va su motori e cabina: proprio dove i dati sembrano dire «tutto bene».</div>
+  </div>
+  <div class="dato passo">Si chiama <b>errore del sopravvissuto</b>. «I grandi imprenditori hanno lasciato l'università»: vediamo chi ce l'ha fatta, non i mille che hanno lasciato e non ce l'hanno fatta.</div>
+  <p class="fonte">La storia è legata al matematico Abraham Wald (1943); la versione che circola è semplificata.</p>
+</section>
+
 <section class="slide scena" data-id="gelati" data-peso="3" data-rumore="discussione" data-fase="gruppo" data-timer="120"
   data-ruoli="F:Fa dire a ognuno un'idea.|C:Guarda i 2 minuti.|V:Chiede: «Che cosa fa salire tutte e due le cose?»|S:Sul foglio grande, parte 3: il fattore nascosto.">
   <div class="occhiello">Nel gruppo · 2 minuti · foglio grande, parte 3</div>
@@ -1775,6 +1862,19 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <div class="grafico-box"><svg class="due-linee" viewBox="0 0 440 240" aria-hidden="true"></svg></div>
   <div class="dato passo">Quando si vendono più gelati ci sono anche più annegamenti. <b>Il gelato fa annegare?</b> Che cos'altro potrebbe far salire tutte e due le cose?</div>
   <p class="fonte">Schema, non dati veri.</p>
+</section>
+
+<section class="slide scena" data-id="causa" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">Legame o causa? · → passo per passo</div>
+  <h2 class="senza-linea">Andare insieme non vuol dire causarsi</h2>
+  <div class="dato passo"><b>Legame</b> (correlazione): due cose salgono e scendono insieme. <b>Causa</b>: se cambio la prima, cambia la seconda.</div>
+  <div class="quattro-d">
+    <div class="passo" style="--c:var(--p16-g-verde)"><i>A → B</i><b>A causa B</b><span>Più ore di sole, più abbronzatura.</span></div>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>B → A</i><b>Al contrario</b><span>Chi va più spesso dal medico è più malato. Non è il medico a far ammalare.</span></div>
+    <div class="passo" style="--c:var(--p16-g-arancio)"><i>C → A, B</i><b>Un fattore nascosto</b><span>Il caldo fa salire i gelati e i bagni al mare. Ecco gli annegamenti.</span></div>
+    <div class="passo" style="--c:var(--p16-g-viola)"><i>?!</i><b>Il caso</b><span>Con tantissimi dati, qualcosa va insieme per pura coincidenza.</span></div>
+  </div>
+  <div class="dato passo">Come si scopre la causa? Con un esperimento: <b>due gruppi a caso</b>, come quello del battito.</div>
 </section>
 
 <section class="slide scena" data-id="cioccolato" data-peso="2" data-rumore="spento" data-fase="tutti">
@@ -1785,11 +1885,26 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <p class="fonte">Schema, non i dati originali. F. H. Messerli (2012), New England Journal of Medicine.</p>
 </section>
 
+<section class="slide scena" data-id="cioccolato-svela" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="3">
+  <div class="occhiello">Inganno n. 3 · lo stesso errore dei gelati</div>
+  <h2 class="senza-linea">Il cioccolato non fa vincere il Nobel</h2>
+  <div class="riquadri" style="--col:2">
+    <div class="passo" style="--c:var(--p16-g-arancio)"><b>Il fattore nascosto</b>Nei Paesi più ricchi si compra più cioccolato e ci sono più università e laboratori.</div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><b>Lo sapeva anche l'autore</b>L'articolo era quasi uno scherzo serio: mostrare quanto è facile scambiare un legame per una causa, anche in una rivista importante.</div>
+  </div>
+</section>
+
 <section class="slide scena" data-id="media" data-peso="2" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Una classe immaginaria · il Sommo preme lo spazio · → la mediana</div>
   <h2 class="senza-linea">La paghetta media di questa classe? 1.000 euro a settimana!</h2>
   <div class="paghette" id="paghette"></div>
   <div class="media-righe"><div>Media: <b class="m-media">0</b> €</div><div class="passo">Mediana (quello che sta nel mezzo): <b class="m-med">15</b> €</div></div>
+</section>
+
+<section class="slide scena" data-id="media-svela" data-peso="2" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="4">
+  <div class="occhiello">Inganno n. 4 · la media</div>
+  <h2 class="senza-linea">Nessuno, in quella classe, riceveva 1.000 euro</h2>
+  <div class="dato passo">Dieci ragazzi tra 10 e 20 euro, e un calciatore famoso con 10.850. La media diventa enorme; quello che sta nel mezzo resta 15. <b>Quando qualcuno dice «in media», chiedete: e nel mezzo?</b></div>
 </section>
 
 <section class="slide scena" data-id="domande-numero" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -1808,6 +1923,45 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
   <h2>Rifacciamo la domanda dell'inizio: la stessa, con gli stessi numeri</h2>
   <p class="grande">1 malato su 1.000. Il test sbaglia 1 volta su 100. Il test è positivo: su 100 positivi, quanti sono malati? Scrivete di nuovo <b>il numero e quanto siete sicuri</b>. Cambiare risposta o tenerla vanno bene tutte e due.</p>
   <div class="mf" data-z="4"></div>
+</section>
+
+<section class="slide scena" data-id="risposta" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-inganno="5">
+  <div class="occhiello">Inganno n. 5 · il test positivo · → un passo alla volta</div>
+  <h2 class="senza-linea">Contiamo le persone, non le percentuali</h2>
+  <div class="omini-box"><canvas class="omini" width="1000" height="420"></canvas>
+    <ol class="rip-passi omini-passi">
+      <li class="passo"><b>1.</b> Immaginate 1.000 persone che fanno il test.</li>
+      <li class="passo"><b>2.</b> 1 su 1.000 è malata: <b style="color:var(--p16-blocco)">questa</b>. Il test la trova.</li>
+      <li class="passo"><b>3.</b> Le altre 999 sono sane.</li>
+      <li class="passo"><b>4.</b> Ma il test sbaglia 1 volta su 100: tra i 999 sani, circa <b style="color:var(--p16-g-arancio)">10 risultano positivi</b> per sbaglio.</li>
+      <li class="passo"><b>5.</b> Tutti i positivi: 1 malato + 10 sani = <b>11</b>.</li>
+      <li class="passo"><b>6.</b> Su 11 positivi, il malato è 1. Su 100 positivi, circa <b>9</b>.</li>
+    </ol>
+  </div>
+  <div class="dato passo">L'errore: confondere «il test sbaglia poco» con «se sei positivo, sei quasi sicuramente malato». Quando una cosa è rara, <b>i falsi allarmi sono più dei veri</b>.</div>
+  <p class="fonte">G. Gigerenzer e U. Hoffrage (1995), Psychological Review.</p>
+</section>
+
+<section class="slide scena" data-id="debriefing" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata data-corta="4:40">
+  <div class="occhiello">Il debriefing, come nella ricerca · → passo per passo</div>
+  <h2 class="senza-linea">Avete notato qualcos'altro di strano?</h2>
+  <div class="riquadri" style="--col:3">
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><b>La regola</b>In psicologia si può ingannare chi partecipa solo se serve, se non fa danni, e se alla fine si svela tutto e si spiega perché.</div>
+    <div class="passo" style="--c:var(--p16-g-rosa)" data-inganno-passo="6"><b>La torta del sondaggio</b>Era nel patto, all'inizio: 64% + 51% + 15% fa 130%. Una torta non può superare il 100%.</div>
+    <div class="passo" style="--c:var(--p16-g-giallo)" data-inganno-passo="7"><b>La domanda 4 del quiz</b>La barra del tempo durava 40 secondi, non un minuto. Ci fidiamo degli strumenti senza controllarli.</div>
+  </div>
+  <div class="dato passo">Gli inganni più forti sono quelli che <b>non si vedono</b>: per questo, nella ricerca, si svela tutto alla fine.</div>
+</section>
+
+<section class="slide scena centro" data-id="inganni-conto" data-peso="3" data-rumore="spento" data-fase="tutti" data-riservata>
+  <div class="occhiello">Il conto finale · → passo per passo</div>
+  <h2 class="senza-linea">Vi ho ingannati 7 volte. Quante ne avevate scoperte prima dello svelamento?</h2>
+  <div class="contatore-inganni grande" aria-hidden="true"><span>inganni svelati</span><b class="n-inganni">0</b></div>
+  <div class="lista-inganni">
+    <span>1 · l'ancora</span><span>2 · le merendine</span><span>3 · il cioccolato</span><span>4 · la paghetta media</span><span>5 · il test positivo</span><span>6 · la torta al 130%</span><span>7 · il minuto di 40 secondi</span><span class="ottavo">8 · il titolo qui sopra</span>
+  </div>
+  <div class="dato passo" data-inganno-passo="8">Contate le etichette: sono <b>8</b>, non 7. Il titolo diceva «7» e ci siamo fidati del numero scritto più che delle nostre dita.</div>
+  <p class="grande passo">I numeri non mentono. <b>Siamo noi a leggerli in fretta.</b></p>
 </section>
 
 <section class="slide" data-id="rituale" data-peso="2" data-rumore="silenzio" data-fase="solo" data-timer="60" data-timer-auto>
