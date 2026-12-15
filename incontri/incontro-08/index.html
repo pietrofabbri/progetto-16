@@ -1151,8 +1151,6 @@ body.con-inganni section.domanda-s.attiva ~ .contatore-inganni.fisso{display:non
 @keyframes arco{to{background-position:200% 0}}
 .cifre-fondo{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .cifre-fondo b{position:absolute;font-weight:700;opacity:.09;color:var(--c);font-variant-numeric:tabular-nums}
-.slide.scena.attiva>h2:not(.lente-domanda):not(.domanda-grande){background-image:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro),var(--p16-g-verde),var(--p16-g-giallo));background-size:300% .14em;animation:p16-titolo .7s .1s cubic-bezier(.2,1.2,.4,1) both,bagliore-t 3.5s 1s ease-in-out infinite,sottolinea 5s linear infinite}
-@keyframes sottolinea{to{background-position:300% 100%}}
 .occhiello{background:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro));-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:700}
 .riquadri>div.passo.visto,.quattro-d>div.passo.visto,.numeri-falsi>div.passo.visto,.due-tempi>div.passo.visto{animation:neon 2.8s 1s ease-in-out infinite}
 @keyframes neon{50%{box-shadow:0 0 28px 2px color-mix(in srgb,var(--c,var(--p16-g-giallo)) 55%,transparent)}}
@@ -4726,6 +4724,11 @@ ${proposta ? `<div class="p16g-riga"><span class="nota" style="margin:0">Ritarda
   document.querySelectorAll("section.slide").forEach((sl, k) => { const d = document.createElement("div"); d.className = "num-slide"; d.textContent = k; sl.appendChild(d); });
   Motore.avvia();
 })();
+  // ---------- 15/12: gli effetti decorativi continui si fermano dopo 2-3 giri (come nell'incontro 7)
+  {
+    const CONTINUI = new Set(["deriva", "puntini", "aurora", "arco", "brilla", "respiro", "ultimi"]);
+    setInterval(() => document.getAnimations().forEach(a => { if (!a.animationName || CONTINUI.has(a.animationName)) return; const t = a.effect && a.effect.getTiming(); if (t && t.iterations === Infinity) a.effect.updateTiming({ iterations: (+t.duration || 1000) < 1500 ? 3 : 2 }); }), 300);
+  }
 </script>
 
 </body>
