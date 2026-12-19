@@ -1438,7 +1438,7 @@ section[data-id="t-regressione"] .regr-vita>div{font-size:clamp(12px,1.05vw,20px
 .fg-quattro>div{grid-template-columns:repeat(4,minmax(0,1fr))}
 .miti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4vw;margin:2vh 0}
 .miti>div{border-radius:16px;padding:1.8vh 1.2vw;border:3px solid var(--p16-g-rosso);background:color-mix(in srgb,var(--p16-g-rosso) 10%,var(--p16-notte));display:flex;flex-direction:column;gap:1vh;font-size:clamp(14px,1.25vw,24px)}
-.miti s{font-weight:700;font-size:1.1em;text-decoration-color:var(--p16-blocco);text-decoration-thickness:4px;color:var(--p16-g-giallo)}
+.miti s{font-weight:700;font-size:1.1em;text-decoration-color:var(--p16-blocco);text-decoration-thickness:2px;color:var(--p16-g-giallo)}
 .miti>div.passo{transform:rotate(-8deg) scale(.4)}.miti>div.passo.visto{transform:none;transition:transform .6s cubic-bezier(.2,1.8,.4,1),opacity .3s}
 .volto-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3vw;align-items:center;margin-top:1vh}
 .volto,.due-sorrisi svg{width:100%;max-height:46vh}
@@ -1984,6 +1984,49 @@ section[data-id="costruisci"] .consegna{font-size:clamp(17px,min(1.6vw,2.9vh),30
 section[data-id="costruisci"] .spunti-tre{margin:1vh 0}
 section[data-id="costruisci"] .dato{font-size:clamp(14px,min(1.3vw,2.3vh),25px);padding:1vh 1.6vw}
 section[data-id="costruisci"] .dato b{font-size:1.3em}
+/* 19/12: osservazioni di Pietro */
+.attrezzi i.inc{font-size:clamp(14px,1.15vw,22px);top:-1.6vh;background:var(--c);color:var(--p16-notte);text-shadow:none;border-radius:99px;padding:.15em .8em}
+.tt2{display:grid;grid-template-columns:1.25fr 1fr;gap:2.5vw;align-items:center;flex:1;min-height:0}
+.tt2-scena{position:relative;height:min(46vh,480px)}
+.tt2-noi{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:5vw;height:5vw;border-radius:50%;background:var(--p16-g-giallo);color:var(--p16-notte);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(14px,1.3vw,24px);z-index:3;box-shadow:0 0 30px var(--p16-g-giallo)}
+.tt2-fascio{position:absolute;left:50%;bottom:2.5vw;width:18vw;height:40vh;margin-left:-9vw;transform-origin:50% 100%;transform:rotate(var(--a,0deg));background:linear-gradient(0deg,color-mix(in srgb,var(--p16-g-giallo) 75%,transparent),transparent 92%);clip-path:polygon(47% 100%,53% 100%,100% 0,0 0);transition:transform .8s cubic-bezier(.3,1.5,.5,1);z-index:1}
+.tt2-cosa{position:absolute;left:50%;top:0;transform:translateX(-50%);background:var(--p16-carta);color:var(--p16-inchiostro);font-weight:700;border-radius:12px;padding:.4em 1em;font-size:clamp(13px,1.15vw,22px);z-index:2;white-space:nowrap}
+.tt2-r{position:absolute;transform:translate(-50%,-50%) scale(0);padding:.35em .9em;border-radius:99px;font-weight:700;font-size:clamp(14px,1.25vw,24px);color:var(--p16-bianco);white-space:nowrap;z-index:2;transition:transform .5s cubic-bezier(.2,1.8,.4,1),opacity .5s}
+.tt2-r.r1{left:12%;top:16%;background:var(--p16-g-rosso)}.tt2-r.r2{left:88%;top:16%;background:var(--p16-g-viola)}.tt2-r.r3{left:9%;top:58%;background:var(--p16-g-arancio)}.tt2-r.r4{left:91%;top:58%;background:var(--p16-g-azzurro)}
+.slide:has(.tp1.visto) .tt2-r.r1,.slide:has(.tp2.visto) .tt2-r.r2,.slide:has(.tp3.visto) .tt2-r.r3,.slide:has(.tp4.visto) .tt2-r.r4{transform:translate(-50%,-50%) scale(1)}
+.slide:has(.tp1.visto) .tt2-fascio{--a:-34deg}.slide:has(.tp2.visto) .tt2-fascio{--a:34deg}.slide:has(.tp3.visto) .tt2-fascio{--a:-62deg}.slide:has(.tp4.visto) .tt2-fascio{--a:62deg}
+.slide:has(.tp6.visto) .tt2-fascio{--a:0deg}
+.slide:has(.tp6.visto) .tt2-r{opacity:.3}
+.slide:has(.tp6.visto) .tt2-cosa{box-shadow:0 0 40px var(--p16-g-giallo);transition:box-shadow .8s}
+.tt2-passi{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.1vh;font-size:clamp(15px,1.4vw,26px);line-height:1.3}
+.tt2-passi b{color:var(--p16-g-giallo)}
+.ng-due{display:grid;grid-template-columns:1.6fr minmax(0,26vw);gap:2vw;align-items:start;flex:1;min-height:0;margin-top:1vh}
+.ng-due .ruoli-quattro{grid-template-columns:1fr 1fr;margin-top:0}
+.fgv{background:var(--p16-carta);color:var(--p16-inchiostro);border-radius:8px;box-shadow:0 18px 40px rgba(0,0,0,.5);transform:rotate(1deg);padding:1.2vh 1.2vw;display:flex;flex-direction:column;gap:.8vh;max-height:64vh;font-size:clamp(12px,1vw,19px)}
+.fgv-testa,.fgv-retro{font-size:.8em;opacity:.6;text-align:center}
+.fgv-sez{border-top:6px solid var(--c);padding-top:.5vh}
+.fgv-sez b{display:block;font-size:1.1em}.fgv-sez small{display:block;font-size:.82em;opacity:.75;margin-bottom:.3vh}
+.fgv-righe{display:grid;grid-template-columns:1fr 1fr;column-gap:1vw;row-gap:.1vh}
+.fgv-righe.una{grid-template-columns:1fr 1fr}
+.fgv-righe i{font-style:normal;font-weight:700;font-size:.85em;border-bottom:2px solid color-mix(in srgb,var(--p16-inchiostro) 25%,transparent);padding:.15vh .2vw;color:var(--c)}
+.fgv.passo{transform:rotate(1deg) translateX(40px);}.fgv.passo.visto{transform:rotate(1deg);transition:transform .6s cubic-bezier(.2,1.6,.4,1),opacity .3s}
+.giro-fasi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2vw;margin-top:2vh}
+.gf{position:relative;cursor:pointer;border-radius:16px;padding:3.6vh 1vw 1.4vh;border:3px solid var(--c);background:color-mix(in srgb,var(--c) 10%,var(--p16-notte));font-size:clamp(13px,1.15vw,22px);text-align:center;line-height:1.3;opacity:.55;transition:opacity .3s,transform .3s,box-shadow .3s}
+.gf i{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--c);color:var(--p16-notte);font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:20px}
+.gf b{display:block;color:var(--c);font-size:1.25em}.gf em{display:block;font-style:normal;font-weight:700;margin-top:.8vh;color:var(--c)}
+.gf.ora{opacity:1;transform:scale(1.06);box-shadow:0 0 40px var(--c);background:color-mix(in srgb,var(--c) 22%,var(--p16-notte))}
+.gf-giro{text-align:center;margin-top:1.5vh;font-size:clamp(14px,1.2vw,22px);opacity:.85}.gf-giro b{color:var(--p16-g-giallo);font-size:1.4em}
+.gesti-tipi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1vw;margin-top:1.5vh}
+.gesti-tipi>div{display:flex;align-items:center;gap:.8vw;border-radius:14px;padding:1vh 1vw;border:3px solid var(--c);background:color-mix(in srgb,var(--c) 14%,var(--p16-notte));font-size:clamp(13px,1.1vw,21px)}
+.gesti-tipi i{font-style:normal;font-weight:800;font-size:2em;color:var(--c)}.gesti-tipi b{display:block;color:var(--c)}
+.gesti-tipi>div.passo{transform:scale(.3)}.gesti-tipi>div.passo.visto{transform:none;transition:transform .5s cubic-bezier(.2,1.8,.4,1),opacity .3s}
+.gesti-sotto{margin:2vh 0 1vh;font-size:clamp(15px,1.35vw,26px)}.gesti-sotto b{color:var(--p16-g-giallo)}
+.gesti-gioco{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1vw}
+.gesti-gioco>div{position:relative;border-radius:14px;padding:1.2vh 1vw 1.2vh 3.4vw;border:3px solid var(--c);background:color-mix(in srgb,var(--c) 10%,var(--p16-notte));display:flex;flex-direction:column;gap:.6vh;font-size:clamp(13px,1.1vw,21px);line-height:1.25}
+.gesti-gioco i{position:absolute;left:.9vw;top:1vh;font-style:normal;font-weight:800;font-size:1.8em;color:var(--c)}
+.gesti-gioco b{font-size:1.5em;color:var(--c);text-shadow:0 0 16px var(--c)}
+.gesti-gioco b.passo{transform:rotateX(90deg)}.gesti-gioco b.passo.visto{transform:none;transition:transform .5s cubic-bezier(.2,1.4,.4,1),opacity .3s}
+.nome-gesti{margin:1vh 0 0;font-size:clamp(15px,1.35vw,26px)}.nome-gesti b{color:var(--p16-g-giallo)}
 </style>
 
 
@@ -2018,45 +2061,49 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <div class="occhiello">Che cosa abbiamo imparato · → passo per passo</div>
   <h2 class="senza-linea">Tre attrezzi che abbiamo già in tasca</h2>
   <div class="attrezzi">
-    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>6</i>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><i class="inc">dall'incontro 6</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><g class="att-catena"><circle cx="20" cy="40" r="12"/><circle cx="70" cy="40" r="12"/><circle cx="120" cy="40" r="12"/><circle cx="170" cy="40" r="12"/></g><path d="M32 40h26M82 40h26M132 40h26" class="att-freccia"/><rect x="150" y="6" width="64" height="20" rx="6" class="att-bollo"/><text x="182" y="21" text-anchor="middle" class="att-bollo-t">FONTE?</text></svg>
       <b>Le quattro domande a una fonte</b><span>Chi l'ha visto o misurato per primo? Come lo sa? Chi altro lo trova, senza copiare? Che cosa ci guadagna?</span></div>
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>7</i>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i class="inc">dall'incontro 7</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><path d="M20 70V8M20 70h190" class="att-assi"/><rect x="50" y="52" width="40" height="18" class="att-b1"/><rect x="130" y="14" width="40" height="56" class="att-b2"/><text x="14" y="12" class="att-t" text-anchor="end">0,99</text><path d="M182 10 l12 -6 M182 10 l12 6" class="att-freccia"/></svg>
       <b>Le quattro domande a un numero</b><span>Su quanti? Da dove parte l'asse, che periodo? Chi manca? È una causa o solo un legame?</span></div>
-    <div class="passo" style="--c:var(--p16-g-verde)"><i>7</i>
+    <div class="passo" style="--c:var(--p16-g-verde)"><i class="inc">dall'incontro 7</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><circle cx="60" cy="40" r="28" class="att-pista"/><circle cx="60" cy="40" r="28" class="att-giro"/><path d="M150 52 a12 12 0 1 1 10 -18 a12 12 0 1 1 10 18 l-10 14z" class="att-cuore"/><rect x="104" y="58" width="30" height="10" rx="3" class="att-freno"/><text x="119" y="78" text-anchor="middle" class="att-t">freno</text></svg>
       <b>Il giro e il freno</b><span>Pensiero e cuore si spingono a vicenda; accorgersene e respirare lento ci riporta il controllo.</span></div>
   </div>
-  <div class="dato passo">Oggi la domanda che le mette insieme: <b>chi vuole convincerci, e perché?</b></div>
+  <div class="dato passo">Oggi una domanda nuova: <b>convincere o manipolare?</b> Chi convince ci dà ragioni e ci lascia liberi di dire no. Chi manipola ci spinge senza che ce ne accorgiamo.</div>
 </section>
 
 <section class="slide scena" data-id="suoni-perche" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Prima di tutto · perché lo facciamo · → passo per passo</div>
   <h2 class="senza-linea">La nostra attenzione vale soldi</h2>
-  <div class="perche-due">
-    <div class="riquadri" style="--col:1">
-      <div class="passo" style="--c:var(--p16-g-rosso)"><b>Tutti la vogliono</b>Notifiche, suoni, colori, titoli urlati: app e pubblicità sono in gara per i nostri secondi. Chi vuole convincerci, prima deve prendersi la nostra attenzione.</div>
-      <div class="passo" style="--c:var(--p16-g-azzurro)"><b>La torcia viene tirata</b>Ogni richiamo sposta la nostra torcia, e di solito non ce ne accorgiamo nemmeno.</div>
-      <div class="passo" style="--c:var(--p16-g-verde)"><b>Riprendersela si allena</b>Accorgersi di dove è andata la torcia, e riportarla dove vogliamo noi.</div>
+  <div class="tt2">
+    <div class="tt2-scena" aria-hidden="true">
+      <span class="tt2-cosa">quello che stiamo facendo</span>
+      <span class="tt2-r r1">notifica</span><span class="tt2-r r2">video</span><span class="tt2-r r3">«ultimi 3!»</span><span class="tt2-r r4">chat</span>
+      <div class="tt2-fascio"></div><div class="tt2-noi">noi</div>
     </div>
-    <div class="torcia-tirata passo" aria-hidden="true">
-      <span class="tt-esca e1">notifica</span><span class="tt-esca e2">video</span><span class="tt-esca e3">«ultimi 3!»</span><span class="tt-esca e4">chat</span>
-      <div class="tt-io">noi</div><div class="tt-fascio"></div>
-    </div>
+    <ol class="tt2-passi">
+      <li class="passo tp1">Arriva una <b>notifica</b>: la torcia della nostra attenzione va lì.</li>
+      <li class="passo tp2">Parte un <b>video</b>, da solo.</li>
+      <li class="passo tp3">Lampeggia <b>«ultimi 3 pezzi!»</b>.</li>
+      <li class="passo tp4">Scrive qualcuno in <b>chat</b>.</li>
+      <li class="passo tp5">Chi prende la nostra attenzione può provare a convincerci: per questo <b>vale soldi</b>.</li>
+      <li class="passo tp6">Riportare la torcia dove vogliamo noi <b>si allena</b>. Proviamo con i suoni.</li>
+    </ol>
   </div>
   <div class="dato passo">Scommessa: <b>quanti suoni diversi ci sono adesso in questa stanza?</b> Scrivete un numero nella zona 2.</div>
   <div class="mf" data-z="2"></div>
 </section>
 
-<section class="slide scena centro" data-id="suoni-1" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="45">
-  <div class="occhiello">Primo giro · 45 secondi · il Sommo dà il via</div>
+<section class="slide scena centro" data-id="suoni-1" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="60">
+  <div class="occhiello">Primo giro · 1 minuto · il Sommo dà il via</div>
   <div class="ascolto"><i></i><i></i><i></i><b>?</b></div>
-  <p class="grande">In silenzio, occhi aperti o sguardo a terra. Contate sulle dita i suoni diversi: la sedia, il corridoio, una voce lontana, il nostro respiro.</p>
+  <p class="grande">In silenzio, occhi aperti o sguardo a terra. Contate sulle dita i suoni diversi: la sedia, il corridoio, una voce lontana, il nostro respiro. Se succede qualcosa, contate anche quello.</p>
 </section>
 
-<section class="slide scena centro" data-id="suoni-2" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="45">
-  <div class="occhiello">Secondo giro · 45 secondi · allargate la torcia</div>
+<section class="slide scena centro" data-id="suoni-2" data-peso="3" data-rumore="silenzio" data-fase="solo" data-timer="60">
+  <div class="occhiello">Secondo giro · 1 minuto · allargate la torcia</div>
   <div class="ascolto largo"><i></i><i></i><i></i><b>?</b></div>
   <p class="grande">Cercate tre suoni in più: <b>il più lontano</b>, <b>il più vicino</b>, <b>uno che viene da voi</b>.</p>
 </section>
@@ -2069,7 +2116,7 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
 <section class="slide scena" data-id="suoni-dopo" data-peso="2" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Che cosa è successo</div>
   <h2 class="senza-linea">I suoni c'erano anche prima. Dove eravamo noi?</h2>
-  <div class="dato passo">In 45 secondi, di solito, i numeri salgono: <b>l'attenzione si allena</b>. Chi decide dove puntare la propria torcia si fa portare via meno facilmente da chi vuole la sua attenzione.</div>
+  <div class="dato passo">In un minuto, di solito, i numeri salgono: <b>l'attenzione si allena</b>. Chi decide dove puntare la propria torcia si fa portare via meno facilmente da chi vuole la sua attenzione.</div>
 </section>
 
 <section class="slide scena centro" data-id="oggi" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -2095,14 +2142,23 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
 
 <section class="slide scena" data-id="nel-gruppo" data-peso="3" data-rumore="spento" data-fase="gruppo">
   <div class="occhiello">Adesso nel gruppo · pronti?</div>
-  <h2 class="senza-linea">Quattro ruoli, un foglio grande diviso in quattro</h2>
+  <h2 class="senza-linea">Quattro ruoli e il foglio grande</h2>
+  <div class="ng-due">
   <div class="ruoli-quattro">
     <div class="passo" style="--c:var(--p16-g-arancio)"><b>Facilitatore</b>Fa parlare tutti, uno alla volta, con il maccherone.</div>
     <div class="passo" style="--c:var(--p16-g-azzurro)"><b>Custode</b>Guarda il tempo e avvisa a metà.</div>
     <div class="passo" style="--c:var(--p16-g-verde)"><b>Verificatore</b>Chiede sempre: «Come lo sai? Chi ci guadagna?»</div>
     <div class="passo" style="--c:var(--p16-g-viola)"><b>Segretario</b>Scrive le risposte del gruppo sul foglio grande.</div>
   </div>
-  <div class="fg-tre fg-quattro passo"><b>Il foglio grande</b><div><span style="--c:var(--p16-g-giallo)">1 · Il Sommo mente?<small>6 righe: V o B</small></span><span style="--c:var(--p16-g-azzurro)">2 · Le facce<small>da 1 a 6: la lettera dell'emozione</small></span><span style="--c:var(--p16-g-rosso)">3 · Il kit<small>6 messaggi: leva, chi ci guadagna, che cosa non dice</small></span><span style="--c:var(--p16-g-verde)">4 · Il tribunale<small>5 casi: un numero da 1 a 5</small></span></div></div>
+  <div class="fgv passo">
+    <div class="fgv-testa">in alto: data e colore del gruppo</div>
+    <div class="fgv-sez" style="--c:var(--p16-g-giallo)"><b>1 · Il Sommo mente?</b><small>6 righe: numero della frase e V o B</small><div class="fgv-righe"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i></div></div>
+    <div class="fgv-sez" style="--c:var(--p16-g-azzurro)"><b>2 · Le facce</b><small>6 righe: numero della faccia e lettera (G, T, R, P, S, D)</small><div class="fgv-righe"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i></div></div>
+    <div class="fgv-sez" style="--c:var(--p16-g-rosso)"><b>3 · Il kit del persuasore</b><small>6 righe: leva, chi ci guadagna, che cosa non dice</small><div class="fgv-righe una"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i></div></div>
+    <div class="fgv-sez" style="--c:var(--p16-g-verde)"><b>4 · Il tribunale</b><small>5 righe: caso e numero da 1 a 5</small><div class="fgv-righe"><i>A</i><i>B</i><i>C</i><i>D</i><i>E</i></div></div>
+    <div class="fgv-retro">dietro: il giro delle facce e OcchioClasse</div>
+  </div>
+  </div>
 </section>
 
 <section class="slide scena" data-id="sommo-regole" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -2148,7 +2204,7 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
     <div class="passo"><s>Chi mente si tocca il naso</s><span>Ci si tocca il viso anche per imbarazzo, freddo, abitudine.</span></div>
     <div class="passo"><s>Chi mente è agitato</s><span>Anche chi dice la verità è agitato, se teme di non essere creduto.</span></div>
   </div>
-  <div class="dato passo">Più di 200 studi, migliaia di persone: guardando in faccia chi parla indoviniamo <b>54 volte su 100</b>. Poco più che tirando una moneta. Per scoprire una bugia servono <b>i fatti</b>, non la faccia.</div>
+  <div class="dato passo">Nessuno di questi segnali è sicuro. Quanto riusciamo davvero a capire dalla faccia di chi parla? Lo vediamo alla fine. Intanto: per scoprire una bugia servono <b>i fatti</b>.</div>
   <p class="fonte">C. F. Bond e B. M. DePaulo (2006), Personality and Social Psychology Review.</p>
 </section>
 
@@ -2158,9 +2214,9 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <div class="volto-box">
     <svg class="volto" viewBox="0 0 200 220" aria-hidden="true"><ellipse cx="100" cy="110" rx="70" ry="88" class="v-viso"/><ellipse cx="72" cy="100" rx="8" ry="6" class="v-occhio"/><ellipse cx="128" cy="100" rx="8" ry="6" class="v-occhio"/><path d="M60 82 q12 -5 24 0 M116 82 q12 -5 24 0" class="v-tratto"/><path d="M100 108 v26 h-8" class="v-tratto"/><path d="M80 158 q20 3 40 0" class="v-tratto"/></svg>
     <div class="contesti">
-      <div class="passo" style="--c:var(--p16-g-arancio)"><svg viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="58" rx="50" ry="16" class="c-piatto"/><path d="M20 55 q40 25 80 0" class="c-minestra"/><path d="M45 30 q5 -10 0 -20 M60 30 q5 -10 0 -20 M75 30 q5 -10 0 -20" class="c-fumo"/></svg><b>Un piatto di minestra fumante</b></div>
-      <div class="passo" style="--c:var(--p16-g-rosa)"><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="25" y="35" width="70" height="45" rx="4" class="c-pacco"/><path d="M60 35 v45 M25 55 h70" class="c-nastro"/><path d="M60 35 q-20 -25 -25 -5 q10 8 25 5 q15 3 25 -5 q-5 -20 -25 5" class="c-nastro"/></svg><b>Un regalo appena aperto</b></div>
-      <div class="passo" style="--c:var(--p16-g-viola)"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M20 45 q10 -30 40 -25 q30 -10 45 20 q10 25 -20 25 h-50 q-25 0 -15 -20z" class="c-nuvola"/><path d="M62 62 l-10 16 h12 l-8 14" class="c-fulmine"/></svg><b>Un temporale, di notte, da soli</b></div>
+      <div class="passo" style="--c:var(--p16-g-arancio)"><svg viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="58" rx="50" ry="16" class="c-piatto"/><path d="M20 55 q40 25 80 0" class="c-minestra"/><path d="M45 30 q5 -10 0 -20 M60 30 q5 -10 0 -20 M75 30 q5 -10 0 -20" class="c-fumo"/></svg><b>Ha davanti un piatto di minestra calda</b></div>
+      <div class="passo" style="--c:var(--p16-g-rosa)"><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="25" y="35" width="70" height="45" rx="4" class="c-pacco"/><path d="M60 35 v45 M25 55 h70" class="c-nastro"/><path d="M60 35 q-20 -25 -25 -5 q10 8 25 5 q15 3 25 -5 q-5 -20 -25 5" class="c-nastro"/></svg><b>Ha appena aperto un regalo</b></div>
+      <div class="passo" style="--c:var(--p16-g-viola)"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M20 45 q10 -30 40 -25 q30 -10 45 20 q10 25 -20 25 h-50 q-25 0 -15 -20z" class="c-nuvola"/><path d="M62 62 l-10 16 h12 l-8 14" class="c-fulmine"/></svg><b>È notte, c'è un temporale ed è solo in casa</b></div>
     </div>
   </div>
 </section>
@@ -2176,9 +2232,9 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <p class="fonte">Il sorriso di Duchenne: P. Ekman, R. J. Davidson e W. V. Friesen (1990), Journal of Personality and Social Psychology.</p>
 </section>
 
-<section class="slide" data-id="ekman-gruppo" data-peso="3" data-rumore="discussione" data-fase="gruppo" data-timer="240" data-timer-auto
-  data-ruoli="F:Faccia per faccia: ognuno dice la sua lettera, poi decidete.|C:Guarda i 4 minuti: 40 secondi a faccia.|V:Dove non siete d'accordo chiede: «Che cosa vedi negli occhi? E nella bocca?»|S:Parte 2 del foglio grande: da 1 a 6, la lettera del gruppo.">
-  <div class="occhiello">Nel gruppo · 4 minuti · foglio grande, parte 2</div>
+<section class="slide" data-id="ekman-gruppo" data-peso="3" data-rumore="discussione" data-fase="gruppo" data-timer="90" data-timer-auto
+  data-ruoli="F:Faccia per faccia: ognuno dice la sua lettera, poi decidete.|C:Guarda il minuto e mezzo: 15 secondi a faccia.|V:Dove non siete d'accordo chiede: «Che cosa vedi negli occhi? E nella bocca?»|S:Parte 2 del foglio grande: da 1 a 6, la lettera del gruppo.">
+  <div class="occhiello">Nel gruppo · 1 minuto e mezzo · foglio grande, parte 2</div>
   <h2>Sei facce, sei emozioni. Il gruppo decide: quale è quale?</h2>
   <div class="facce-sei">
     <div><svg class="faccia" data-e="sorpresa" viewBox="0 0 200 220"></svg><b>1</b></div>
@@ -2320,49 +2376,48 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <div class="occhiello">Il giro delle facce · un gruppo alla volta · → passo per passo</div>
   <h2 class="senza-linea">Alzate la faccia. Gli altri gruppi indovinano</h2>
   <div class="emo-possibili"><small>le 12 emozioni possibili</small><span style="--c:var(--p16-g-rosa);--k:0">imbarazzo</span><span style="--c:var(--p16-g-blu);--k:1">noia</span><span style="--c:var(--p16-g-giallo);--k:2">orgoglio</span><span style="--c:var(--p16-g-viola);--k:3">disprezzo</span><span style="--c:var(--p16-g-azzurro);--k:4">delusione</span><span style="--c:var(--p16-g-verde);--k:5">sollievo</span><span style="--c:var(--p16-g-arancio);--k:6">confusione</span><span style="--c:var(--p16-g-rosso);--k:7">ansia</span><span style="--c:var(--p16-g-petrolio);--k:8">gelosia</span><span style="--c:var(--p16-g-rosa);--k:9">timidezza</span><span style="--c:var(--p16-g-giallo);--k:10">curiosità</span><span style="--c:var(--p16-g-viola);--k:11">senso di colpa</span></div>
-  <div class="giro-passi">
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>10"</i><b>Mostrate</b>Il segretario dice il colore del gruppo e alza la faccia definitiva per 10 secondi.</div>
-    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>✎</i><b>Scrivete</b>Gli altri gruppi, sul retro del foglio grande, una riga: <em>colore del gruppo: emozione</em>.</div>
-    <div class="passo" style="--c:var(--p16-g-verde)"><i>+1</i><b>Svelate</b>Il gruppo legge la tessera. Ogni gruppo che ha indovinato: +1 a lui e +1 a chi l'ha disegnata.</div>
+  <div class="giro-fasi" title="Il Sommo clicca su ogni fase">
+    <div class="gf" data-sec="10" style="--c:var(--p16-g-giallo)"><i>1</i><b>Mostrate</b><span>Il segretario dice il colore del gruppo e alza la faccia definitiva.</span><em>10 secondi</em></div>
+    <div class="gf" data-sec="20" style="--c:var(--p16-g-azzurro)"><i>2</i><b>Scrivete</b><span>Gli altri gruppi, sul retro del foglio grande: <u>colore: emozione</u>.</span><em>20 secondi</em></div>
+    <div class="gf" style="--c:var(--p16-g-verde)"><i>3</i><b>Svelate</b><span>Il gruppo legge la tessera ad alta voce.</span><em>quando lo dice il Sommo</em></div>
+    <div class="gf" style="--c:var(--p16-g-rosa)"><i>4</i><b>Punti</b><span>Mani alzate: chi ha indovinato? +1 a quel gruppo e +1 a chi ha disegnato.</span><em>poi il gruppo dopo</em></div>
   </div>
-  <div class="retro-es passo"><small>retro del foglio grande, per esempio</small><span style="--c:var(--p16-g-verde)">Verde: sollievo</span><span style="--c:var(--p16-g-blu)">Blu: noia</span><span style="--c:var(--p16-g-rosa)">Rosa: imbarazzo</span><span class="vuota">...</span></div>
+  <p class="gf-giro">Il Sommo clicca su ogni fase · tocca al gruppo n. <b class="gf-n">1</b></p>
   <div class="pezzo-decide passo"><b>Alla fine: che cosa vi ha fatto indovinare?</b><span style="--c:var(--p16-g-rosso)">le sopracciglia</span><span style="--c:var(--p16-g-viola)">gli occhi</span><span style="--c:var(--p16-g-giallo)">la bocca</span><span style="--c:var(--p16-g-azzurro)">lo sguardo</span></div>
 </section>
 
-<section class="slide scena" data-id="gesti" data-peso="2" data-rumore="spento" data-fase="tutti">
-  <div class="occhiello">Non solo la faccia · le mani · → uno alla volta</div>
-  <h2 class="senza-linea">Quattro tipi di gesti</h2>
-  <div class="gesti">
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>E</i><b>Emblemi</b><span>Gesti che sostituiscono le parole: il pollice in su, «che vuoi?» con le dita unite. Molti sono italianissimi.</span></div>
-    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>I</i><b>Illustratori</b><span>Le mani che disegnano mentre parliamo: «era grande così», «poi è andato di là».</span></div>
-    <div class="passo" style="--c:var(--p16-g-verde)"><i>R</i><b>Regolatori</b><span>Annuire per far continuare, alzare la mano per prendere la parola, guardare l'orologio.</span></div>
-    <div class="passo" style="--c:var(--p16-g-rosa)"><i>M</i><b>Manipolatori</b><span>Toccarsi i capelli, giocare con la penna, grattarsi: il corpo che si calma da solo.</span></div>
+<section class="slide scena" data-id="gesti" data-peso="2" data-rumore="discussione" data-fase="tutti">
+  <div class="occhiello">Non solo la faccia · le mani · → passo per passo · il Sommo fa i gesti</div>
+  <h2 class="senza-linea">Le mani parlano: quattro tipi di gesti</h2>
+  <div class="gesti-tipi">
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i>E</i><b>Emblemi</b><span>sostituiscono una parola</span></div>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>I</i><b>Illustratori</b><span>disegnano mentre parliamo</span></div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><i>R</i><b>Regolatori</b><span>decidono chi parla</span></div>
+    <div class="passo" style="--c:var(--p16-g-rosa)"><i>M</i><b>Manipolatori</b><span>calmano il corpo</span></div>
   </div>
+  <p class="gesti-sotto passo">Indovina l'<b>emblema</b>: il Sommo fa il gesto, la classe dice che cosa vuol dire.</p>
+  <div class="gesti-gioco">
+    <div style="--c:var(--p16-g-giallo)"><i>1</i><span>Dita unite verso l'alto, la mano va su e giù</span><b class="passo">«Ma che vuoi?»</b></div>
+    <div style="--c:var(--p16-g-rosa)"><i>2</i><span>L'indice sulla guancia, che ruota</span><b class="passo">«Buono!»</b></div>
+    <div style="--c:var(--p16-g-azzurro)"><i>3</i><span>Il palmo scivola sul dorso dell'altra mano e parte, come un aereo</span><b class="passo">«Me ne vado»</b></div>
+    <div style="--c:var(--p16-g-rosso)"><i>4</i><span>L'indice sotto l'occhio tira giù la palpebra</span><b class="passo">«Occhio!»</b></div>
+    <div style="--c:var(--p16-g-verde)"><i>5</i><span>Pollice e indice che si sfregano</span><b class="passo">«Soldi»</b></div>
+    <div style="--c:var(--p16-g-viola)"><i>6</i><span>La mano aperta, palmo in giù, che dondola</span><b class="passo">«Così così»</b></div>
+  </div>
+  <div class="dato passo">Un turista giapponese li capirebbe? Gli emblemi <b>si imparano</b>, come le parole: cambiano da un Paese all'altro.</div>
   <p class="fonte">P. Ekman e W. V. Friesen (1969), Semiotica.</p>
-</section>
-
-<section class="slide scena centro" data-id="gesti-gioco" data-peso="2" data-rumore="discussione" data-fase="tutti">
-  <div class="occhiello">Il Sommo fa il gesto descritto · la classe dice che cosa vuol dire · → il prossimo</div>
-  <h2 class="senza-linea">Indovina l'emblema</h2>
-  <div class="gesti-fare">
-    <div class="passo"><i>1</i>Dita di una mano unite verso l'alto, la mano va su e giù</div>
-    <div class="passo"><i>2</i>L'indice appoggiato sulla guancia, che ruota</div>
-    <div class="passo"><i>3</i>Il palmo di una mano scivola veloce sul dorso dell'altra e parte in avanti, come un aereo che decolla</div>
-    <div class="passo"><i>4</i>L'indice sotto l'occhio, che tira giù la palpebra</div>
-    <div class="passo"><i>5</i>Pollice e indice che si sfregano</div>
-    <div class="passo"><i>6</i>La mano aperta, palmo in giù, che dondola</div>
-  </div>
 </section>
 
 <section class="slide scena" data-id="manipolatori" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Il mito del detective · → passo per passo</div>
   <h2 class="senza-linea">Si tocca i capelli: allora mente?</h2>
+  <p class="nome-gesti">Questi gesti si chiamano <b>manipolatori</b>: il corpo che si calma da solo</p>
   <div class="nuvola-gesti">
     <span style="--c:var(--p16-g-giallo)">si tocca i capelli</span><span style="--c:var(--p16-g-rosa)">gioca con la penna</span><span style="--c:var(--p16-g-azzurro)">si morde le labbra</span><span style="--c:var(--p16-g-verde)">si gratta il collo</span><span style="--c:var(--p16-g-viola)">si sistema gli occhiali</span><span style="--c:var(--p16-g-arancio)">si tocca l'orecchio</span><span style="--c:var(--p16-g-rosso)">si strofina le mani</span><span style="--c:var(--p16-g-giallo)">fa girare l'anello</span><span style="--c:var(--p16-g-azzurro)">batte il piede</span><span style="--c:var(--p16-g-rosa)">si aggiusta la maglia</span><span style="--c:var(--p16-g-verde)">scrocchia le dita</span><span style="--c:var(--p16-g-viola)">si mangia le unghie</span>
   </div>
   <div class="mito-fatto">
     <div class="passo mito"><b>Il mito</b>Sono i segnali di chi mente.</div>
-    <div class="passo fatto"><b>I fatti</b>Sono gesti con cui il corpo si calma da solo: dicono disagio, stanchezza, noia. Anche chi dice la verità è a disagio, se teme di non essere creduto.</div>
+    <div class="passo fatto"><b>I fatti</b>Dicono disagio, stanchezza, noia. Anche chi dice la verità è a disagio, se teme di non essere creduto.</div>
   </div>
   <div class="dato passo">Un gesto dice <b>come sta</b> una persona, non <b>se dice il vero</b>.</div>
 </section>
@@ -2403,9 +2458,9 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
 
 <section class="slide scena" data-id="critica-aeroporti" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Le prove contro (3) · prima dite la vostra, poi la risposta</div>
-  <h2 class="senza-linea">Agenti addestrati a scoprire i malintenzionati dalle facce, negli aeroporti americani. Funzionava?</h2>
-  <div class="risposta-grande passo"><b>nessuna prova</b><span>Dal 2007 il programma è costato centinaia di milioni di dollari. Nel 2013 i controllori del governo hanno scritto che non c'erano prove che funzionasse meglio del caso.</span></div>
-  <div class="dato passo">Chi vende programmi che «leggono le emozioni» dalle facce vende spesso <b>più di quello che sanno fare</b>.</div>
+  <h2 class="senza-linea">Negli aeroporti americani, agenti addestrati a riconoscere dalla faccia chi ha cattive intenzioni. Funzionava?</h2>
+  <div class="risposta-grande passo"><b>nessuna prova</b><span>Costo: centinaia di milioni di dollari. Controllo del governo, 2013: nessuna prova che funzionasse meglio del caso.</span></div>
+  <div class="dato passo">Chi vende programmi che «leggono le emozioni» promette spesso <b>più di quello che sanno fare</b>.</div>
   <p class="fonte">U.S. Government Accountability Office (2013), rapporto sul programma SPOT.</p>
 </section>
 
@@ -2430,10 +2485,10 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <div class="occhiello">Nel gruppo · 5 minuti · retro del foglio grande, sotto le facce</div>
   <h2>OcchioClasse: la comprereste? Quattro righe sul foglio</h2>
   <ol class="passi-op passi-scrivi">
-    <li style="--c:var(--p16-g-azzurro)"><i>1</i><b>Funziona?</b><span>Cerchiate <span class="cerchia">SÌ</span> <span class="cerchia">NO</span> <span class="cerchia">NON SI SA</span> e scrivete una prova di oggi.</span></li>
-    <li style="--c:var(--p16-g-rosa)"><i>2</i><b>Chi ci guadagna?</b><span>Mettete in fila, dal più al meno: azienda, scuola, prof, genitori, noi.</span></li>
+    <li style="--c:var(--p16-g-azzurro)"><i>1</i><b>Funziona?</b><span>Scrivete <span class="cerchia">SÌ</span>, <span class="cerchia">NO</span> o <span class="cerchia">NON SI SA</span>, e una prova di oggi.</span></li>
+    <li style="--c:var(--p16-g-rosa)"><i>2</i><b>Chi ci guadagna?</b><span>Scrivete in ordine, da chi ci guadagna di più a chi di meno: azienda, scuola, prof, genitori, noi.</span></li>
     <li style="--c:var(--p16-g-verde)"><i>3</i><b>Che cosa rischiamo?</b><span>Un rischio, in una riga.</span></li>
-    <li style="--c:var(--p16-g-rosso)"><i>!</i><b>Decisione</b><span>Cerchiate <span class="cerchia">SÌ</span> <span class="cerchia">NO</span> <span class="cerchia">SÌ, SE...</span> e scrivete la condizione.</span></li>
+    <li style="--c:var(--p16-g-rosso)"><i>!</i><b>Decisione</b><span>Scrivete <span class="cerchia">SÌ</span>, <span class="cerchia">NO</span> o <span class="cerchia">SÌ, SE...</span> con la condizione.</span></li>
   </ol>
 </section>
 
@@ -2451,9 +2506,9 @@ section[data-id="costruisci"] .dato b{font-size:1.3em}
   <p class="fonte">R. B. Cialdini (1984), «Le armi della persuasione». L'autorità e l'ancora le abbiamo già incontrate; le altre quattro sono nuove.</p>
 </section>
 
-<section class="slide" data-id="kit" data-peso="3" data-rumore="discussione" data-fase="gruppo" data-timer="480" data-timer-auto
-  data-ruoli="F:Un messaggio a testa da leggere ad alta voce, poi tutti dicono la leva.|C:Guarda gli 8 minuti: poco più di un minuto a messaggio.|V:Per ogni messaggio chiede: «Chi ci guadagna? Che cosa non ci dicono?»|S:Parte 3 del foglio grande: per ogni messaggio la leva, chi ci guadagna, che cosa non dice.">
-  <div class="occhiello">Nel gruppo · fase 1 · 8 minuti · foglio grande, parte 3</div>
+<section class="slide" data-id="kit" data-peso="3" data-rumore="discussione" data-fase="gruppo" data-timer="240" data-timer-auto
+  data-ruoli="F:Un messaggio a testa da leggere ad alta voce, poi tutti dicono la leva.|C:Guarda i 4 minuti: 40 secondi a messaggio.|V:Per ogni messaggio chiede: «Chi ci guadagna? Che cosa non ci dicono?»|S:Parte 3 del foglio grande: per ogni messaggio la leva, chi ci guadagna, che cosa non dice.">
+  <div class="occhiello">Nel gruppo · fase 1 · 4 minuti · foglio grande, parte 3</div>
   <h2>Sei messaggi. Per ognuno: quale leva? Chi ci guadagna? Che cosa non dice?</h2>
   <div class="leve-chip"><span style="--c:var(--p16-g-rosa)">↔ reciprocità: un regalo</span><span style="--c:var(--p16-g-azzurro)">✓ impegno: hai già iniziato</span><span style="--c:var(--p16-g-verde)">∑ riprova sociale: lo fanno tutti</span><span style="--c:var(--p16-g-giallo)">★ autorità: l'esperto</span><span style="--c:var(--p16-g-arancio)">♥ simpatia: sembra un amico</span><span style="--c:var(--p16-g-rosso)">! scarsità: sta per finire</span></div>
   <div class="messaggi">
@@ -4718,6 +4773,22 @@ ${proposta ? `<div class="p16g-riga"><span class="nota" style="margin:0">Ritarda
   if (!calmo) { let kc = 0; document.querySelectorAll("section.slide").forEach(sl => { let era = false; new MutationObserver(() => { const ora = sl.classList.contains("attiva"); if (ora && !era) { const c = document.createElement("div"); c.className = "cometa"; c.style.setProperty("--c", TINTE[kc++ % TINTE.length]); c.style.top = (8 + Math.random() * 30) + "vh"; c.style.setProperty("--y", (50 + Math.random() * 45) + "vh"); document.body.appendChild(c); setTimeout(() => c.remove(), 1000); } era = ora; }).observe(sl, { attributes: true, attributeFilter: ["class"] }); }); }
   document.querySelectorAll(".tessera-es").forEach(el => { let era = false; new MutationObserver(() => { const ora = el.classList.contains("visto"); if (ora && !era) setTimeout(() => { const [x, y] = centro(el); botto(70, x, y); }, 600); era = ora; }).observe(el, { attributes: true, attributeFilter: ["class"] }); });
   osserva('section[data-id="costruisci-giro"]', () => setTimeout(() => botto(60, 50, 25), 900));
+  // ---------- 19/12: il giro delle facce, fase per fase: le scandisce il Sommo con un clic
+  {
+    const sl = document.querySelector('section[data-id="costruisci-giro"]');
+    if (sl) {
+      const fasi = [...sl.querySelectorAll(".gf")], nEl = sl.querySelector(".gf-n"); let giro = 1, ora = -1, tic = null;
+      fasi.forEach((f, k) => { const em = f.querySelector("em"), testo = em.textContent;
+        f.addEventListener("click", e => { e.stopPropagation(); e.preventDefault();
+          if (k === 0 && ora === 3) { giro++; nEl.textContent = giro; }
+          ora = k; clearInterval(tic); fasi.forEach(x => { x.classList.remove("ora"); x.querySelector("em").textContent = x.dataset.t || x.querySelector("em").textContent; });
+          f.dataset.t = testo; f.classList.add("ora"); const [x, y] = centro(f); botto(25, x, y);
+          const sec = +f.dataset.sec; if (sec) { let r = sec; em.textContent = r + " secondi"; tic = setInterval(() => { r--; em.textContent = r > 0 ? r + " secondi" : "tempo!"; if (r <= 0) clearInterval(tic); }, 1000); }
+        });
+        f.addEventListener("mousedown", e => e.stopPropagation());
+      });
+    }
+  }
 
   // ---------- filo rosso (D-102) e numero di ogni slide (da 0: l'appello)
   document.querySelectorAll("section.slide[data-peso]").forEach(sl => { const f = document.createElement("div"); f.className = "filo"; sl.appendChild(f); });
