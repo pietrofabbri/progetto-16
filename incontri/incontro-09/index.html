@@ -1151,8 +1151,6 @@ body.con-inganni section.domanda-s.attiva ~ .contatore-inganni.fisso{display:non
 @keyframes arco{to{background-position:200% 0}}
 .cifre-fondo{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .cifre-fondo b{position:absolute;font-weight:700;opacity:.09;color:var(--c);font-variant-numeric:tabular-nums}
-.slide.scena.attiva>h2:not(.lente-domanda):not(.domanda-grande){background-image:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro),var(--p16-g-verde),var(--p16-g-giallo));background-size:300% .14em;animation:p16-titolo .7s .1s cubic-bezier(.2,1.2,.4,1) both,bagliore-t 3.5s 1s ease-in-out infinite,sottolinea 5s linear infinite}
-@keyframes sottolinea{to{background-position:300% 100%}}
 .occhiello{background:linear-gradient(90deg,var(--p16-g-giallo),var(--p16-g-rosa),var(--p16-g-azzurro));-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:700}
 .riquadri>div.passo.visto,.quattro-d>div.passo.visto,.numeri-falsi>div.passo.visto,.due-tempi>div.passo.visto{animation:neon 2.8s 1s ease-in-out infinite}
 @keyframes neon{50%{box-shadow:0 0 28px 2px color-mix(in srgb,var(--c,var(--p16-g-giallo)) 55%,transparent)}}
@@ -2236,6 +2234,7 @@ section[data-id="t-onda"] .onda{height:22vh}
 .scena-mossa{font-size:clamp(17px,1.7vw,32px)}
 .slide.attiva .scena-mossa.visto{animation:pill 2s ease-in-out infinite}
 section[data-id="orso-svela"] .numerone b,section[data-id="pratica-dopo"] .numerone b{font-size:clamp(90px,12vw,220px)}
+.attrezzi i.inc{font-size:clamp(14px,1.15vw,22px);top:-1.6vh;background:var(--c);color:var(--p16-notte);text-shadow:none;border-radius:99px;padding:.15em .8em}
 </style>
 
 
@@ -2259,18 +2258,31 @@ section[data-id="orso-svela"] .numerone b,section[data-id="pratica-dopo"] .numer
   <div class="occhiello">Da dove veniamo · → passo per passo</div>
   <h2 class="senza-linea">Tre incontri su chi prova a convincerci da fuori</h2>
   <div class="attrezzi">
-    <div class="passo" style="--c:var(--p16-g-azzurro)"><i>6</i>
+    <div class="passo" style="--c:var(--p16-g-azzurro)"><i class="inc">dall'incontro 6</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><g class="att-catena"><circle cx="20" cy="40" r="12"/><circle cx="70" cy="40" r="12"/><circle cx="120" cy="40" r="12"/><circle cx="170" cy="40" r="12"/></g><path d="M32 40h26M82 40h26M132 40h26" class="att-freccia"/><rect x="150" y="6" width="64" height="20" rx="6" class="att-bollo"/><text x="182" y="21" text-anchor="middle" class="att-bollo-t">FONTE?</text></svg>
       <b>Chi scrive le notizie</b><span>Chi l'ha visto per primo? Come lo sa? Chi ci guadagna?</span></div>
-    <div class="passo" style="--c:var(--p16-g-giallo)"><i>7</i>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><i class="inc">dall'incontro 7</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><path d="M20 70V8M20 70h190" class="att-assi"/><rect x="50" y="52" width="40" height="18" class="att-b1"/><rect x="130" y="14" width="40" height="56" class="att-b2"/><text x="14" y="12" class="att-t" text-anchor="end">0,99</text></svg>
       <b>Chi fa i grafici</b><span>Numeri veri che raccontano una storia sbagliata.</span></div>
-    <div class="passo" style="--c:var(--p16-g-rosa)"><i>8</i>
+    <div class="passo" style="--c:var(--p16-g-rosa)"><i class="inc">dall'incontro 8</i>
       <svg class="att-scena" viewBox="0 0 220 80" aria-hidden="true"><path d="M30 64 h160" class="att-assi"/><path d="M110 64 l-10 -14 h20z" class="att-fulcro"/><path d="M40 62 L180 34" class="att-leva"/><circle cx="180" cy="26" r="9" class="att-peso"/></svg>
       <b>Chi fa le pubblicità</b><span>Le facce, le leve, i quattro semafori.</span></div>
   </div>
   <div class="giro-dentro passo"><span class="gd-fuori">fuori</span><span class="gd-freccia">↻</span><span class="gd-dentro">dentro</span></div>
   <div class="dato passo">Oggi guardiamo dentro di noi. <b>Che cosa ci spinge a fare una cosa, o a non farla?</b> Le voglie che arrivano da sole, le abitudini, e il motivo per cui vogliamo quello che vogliamo.</div>
+</section>
+
+<section class="slide scena" data-id="viso-54" data-peso="3" data-rumore="spento" data-fase="tutti">
+  <div class="occhiello">Dall'incontro 8 · il pezzo che ci mancava · → passo per passo</div>
+  <h2 class="senza-linea">Guardando la faccia di chi parla, quante volte capiamo se dice una bugia?</h2>
+  <div class="numerone"><b data-fino="54">0</b><span>volte su 100</span></div>
+  <div class="moneta-due">
+    <div class="passo" style="--c:var(--p16-grigio)"><b>50</b>Tirando una moneta, senza guardare nessuno, si indovina 50 volte su 100.</div>
+    <div class="passo" style="--c:var(--p16-g-giallo)"><b>54</b>Guardando la faccia, 54 volte su 100: solo 4 in più della moneta.</div>
+    <div class="passo" style="--c:var(--p16-g-verde)"><b>200+</b>È la media di più di 200 studi, con migliaia di persone. Neanche poliziotti e giudici fanno molto meglio.</div>
+  </div>
+  <div class="dato passo">La faccia mostra le emozioni, ma non se una frase è vera. <b>Le bugie si scoprono con i fatti.</b></div>
+  <p class="fonte">C. F. Bond e B. M. DePaulo (2006), Personality and Social Psychology Review.</p>
 </section>
 
 <section class="slide scena centro" data-id="oggi" data-peso="3" data-rumore="spento" data-fase="tutti">
@@ -2344,7 +2356,7 @@ section[data-id="orso-svela"] .numerone b,section[data-id="pratica-dopo"] .numer
 
 <section class="slide scena" data-id="pratica-perche" data-peso="3" data-rumore="spento" data-fase="tutti">
   <div class="occhiello">Perché vale la pena · → passo per passo</div>
-  <h2 class="senza-linea">Due minuti che allenano un superpotere</h2>
+  <h2 class="senza-linea">Due minuti per allenarsi ad accorgersi</h2>
   <div class="super3">
     <div class="passo" style="--c:var(--p16-g-giallo)"><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M10 30 h60 M20 30 l-8 -8 M20 30 l-8 8" class="bs-tr"/><circle cx="56" cy="30" r="12" class="bs-tr"/></svg><b>Lo spazio prima della mossa</b>Tra il pensiero e il gesto c'è un attimo. Chi lo vede, sceglie.</div>
     <div class="passo" style="--c:var(--p16-g-azzurro)"><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M14 46 h52 M20 46 v-12 M34 46 v-20 M48 46 v-28 M62 46 v-36" class="bs-tr"/></svg><b>Vale dappertutto</b>Verifica, lite, partita, video che non finisce mai.</div>
@@ -4038,6 +4050,7 @@ window.P16_PALETTE = {
   { const r = document.querySelectorAll(".recap > .passo"), u = r[r.length - 1]; if (u) new MutationObserver(() => { if (u.classList.contains("visto")) setTimeout(() => botto(90, 50, 40), 500); }).observe(u, { attributes: true, attributeFilter: ["class"] }); }
 
   // ---------- la risposta: il numero che sale
+  osserva('section[data-id="viso-54"]', sl => { const b = sl.querySelector("[data-fino]"); const fin = +b.dataset.fino, t0 = performance.now(); const p = now => { const f = Math.min(1, (now - t0) / 1800); b.textContent = Math.round(fin * (1 - Math.pow(1 - f, 3))); if (f < 1) requestAnimationFrame(p); }; requestAnimationFrame(p); });
   osserva('section[data-id="risposta"]', sl => { const b = sl.querySelector("[data-fino]"); if (!b) return; const fin = +b.dataset.fino, t0 = performance.now(); const p = now => { const f = Math.min(1, (now - t0) / 1800); b.textContent = Math.round(fin * (1 - Math.pow(1 - f, 3))); if (f < 1) requestAnimationFrame(p); else botto(120, 50, 35); }; requestAnimationFrame(p); });
   osserva('section[data-id="oggi"]', () => setTimeout(() => botto(110, 50, 30), 1100));
   osserva('section[data-id="firma-svela"], section[data-id="consigli-svela"], section[data-id="t-barnum"]', () => setTimeout(() => botto(80, 50, 25), 400));
@@ -4333,6 +4346,11 @@ window.P16_PALETTE = {
   document.querySelectorAll("section.slide").forEach((sl, k) => { const d = document.createElement("div"); d.className = "num-slide"; d.textContent = k; sl.appendChild(d); });
   Motore.avvia();
 })();
+  // ---------- 22/12: gli effetti decorativi continui si fermano dopo 2-3 giri (come negli incontri 7 e 8)
+  {
+    const CONTINUI = new Set(["deriva", "puntini", "aurora", "arco", "brilla", "respiro", "ultimi"]);
+    setInterval(() => document.getAnimations().forEach(a => { if (!a.animationName || CONTINUI.has(a.animationName)) return; const t = a.effect && a.effect.getTiming(); if (t && t.iterations === Infinity) a.effect.updateTiming({ iterations: (+t.duration || 1000) < 1500 ? 3 : 2 }); }), 300);
+  }
 </script>
 
 </body>
